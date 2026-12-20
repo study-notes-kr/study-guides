@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0E0D34">
+<title>수능 1타 초등 공부법 · 핵심편</title>
+<meta name="description" content="수능 1타 강사·문해력 전문가·만점자 공개 인터뷰와 도서를 정리한 초등 공부 로드맵. 과목별 로드맵과 교과서 고전, 도서와 유튜브, 핵심편 실천 카드까지 한 곳에.">
+<meta property="og:title" content="수능 1타 초등 공부법 · 핵심편">
+<meta property="og:description" content="과목별 로드맵과 교과서 고전, 도서와 유튜브, 핵심편 실천 카드까지 — 웹으로 바로 보거나 PDF로 저장해 두고 보세요.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/">
+<style>
+:root{
+  --ink:#17163A;
+  --ink-2:#5E5C7A;
+  --ink-3:#8E8CA8;
+  --line:#ECEAF4;
+  --line-2:#D9D6E8;
+  --bg:#FAFAFC;
+  --surface:#FFFFFF;
+  --coral:#E9553F;
+  --tint:#FFECE6;
+  --maxw:460px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.62;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+
+/* ---------- header : deep indigo → violet/cobalt + peach glow mesh ---------- */
+.hero{
+  position:relative;max-width:var(--maxw);margin:0 auto;padding:26px 22px 46px;
+  color:#fff;overflow:hidden;border-radius:0 0 30px 30px;
+  background:
+    radial-gradient(88% 70% at 4% 0%,   rgba(56,104,255,.95) 0%, rgba(56,104,255,0) 58%),
+    radial-gradient(74% 66% at 104% 6%, rgba(150,84,255,.92) 0%, rgba(150,84,255,0) 62%),
+    radial-gradient(64% 56% at 100% 100%, rgba(255,146,116,.58) 0%, rgba(255,146,116,0) 64%),
+    radial-gradient(60% 56% at -6% 100%, rgba(122,92,255,.55) 0%, rgba(122,92,255,0) 64%),
+    linear-gradient(176deg,#0E0D34 0%,#0A0926 48%,#0C0A2B 100%);
+  box-shadow:0 22px 44px -26px rgba(14,13,52,.7);
+}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero::before{width:330px;height:330px;right:-140px;top:-170px;border:1px solid rgba(255,255,255,.11)}
+.hero::after{width:220px;height:220px;right:-88px;top:-112px;border:1px solid rgba(255,255,255,.07)}
+.hero-in{position:relative;z-index:1}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.62);white-space:nowrap}
+.mast b{font-weight:800;color:#fff}
+.rule{height:1px;margin-top:12px;background:linear-gradient(90deg,rgba(255,255,255,.42) 0%,rgba(255,255,255,.12) 55%,rgba(255,255,255,0) 100%)}
+.eyebrow{display:flex;align-items:center;gap:9px;margin:22px 0 0;font-size:12.5px;font-weight:700;color:#FFD9CB;line-height:1.4}
+.eyebrow i{width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,#FFB38F,#FF7E63)}
+.title{margin:10px 0 0;display:flex;flex-direction:column;font-weight:800;line-height:.98;letter-spacing:-.045em;color:#fff}
+.title span{display:block;white-space:nowrap}
+.title span:nth-child(1){font-size:40px}
+.title span:nth-child(2){font-size:48px;margin-top:2px}
+.title span:nth-child(3){font-size:58px;margin-top:2px}
+.title em{font-style:normal;background:linear-gradient(102deg,#FFE2B8 0%,#FFA07E 30%,#E592FF 68%,#9DB6FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.deck{margin:18px 0 0;font-size:14px;line-height:1.64;font-weight:500;color:rgba(255,255,255,.82)}
+.deck b{font-weight:700;color:#fff}
+.pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border-radius:999px;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.21);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 6px 16px rgba(5,5,30,.22);
+  font-size:12.5px;font-weight:700;color:#fff;white-space:nowrap}
+.pill i{display:block;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+
+/* ---------- main card ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px 44px}
+.card{
+  position:relative;margin-top:-26px;background:var(--surface);
+  border:1px solid var(--line);border-radius:24px;padding:24px 20px 20px;
+  box-shadow:0 16px 36px rgba(23,22,64,.075),0 1px 2px rgba(23,22,64,.05);
+}
+.kicker{margin:0 0 4px;font-size:10.5px;font-weight:800;letter-spacing:.24em;color:var(--coral);line-height:1.4}
+.card h2{margin:0 0 8px;font-size:22px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+.desc{margin:0 0 18px;font-size:14px;line-height:1.68;color:var(--ink-2)}
+.desc b{color:var(--ink);font-weight:700}
+.actions{display:grid;gap:8px}
+.row{display:flex;gap:8px}
+.row .btn{flex:1 1 0;min-width:0;padding-left:8px;padding-right:8px;font-size:13.5px;white-space:nowrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 16px;
+  border-radius:15px;font-size:15px;font-weight:800;letter-spacing:-.02em;text-align:center;
+  transition:transform .12s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+.btn.primary{color:#fff;background:linear-gradient(135deg,#17163A 0%,#2E2A6E 55%,#4B3FC8 100%);box-shadow:0 12px 22px -14px rgba(46,42,110,.8)}
+.btn.secondary{color:var(--ink);background:#fff;border:1.5px solid var(--line-2)}
+.btn.secondary.warm{color:#9A2F1B;border-color:#F5C7B8;background:#FFF7F3}
+.features{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:6px}
+.features li{position:relative;padding-left:15px;font-size:12.5px;line-height:1.55;color:var(--ink-2)}
+.features li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#FF8266,#7C5CFA)}
+
+/* ---------- note / foot ---------- */
+.note{
+  margin-top:16px;padding:13px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  font-size:12.5px;line-height:1.6;color:var(--ink-2);display:flex;gap:9px;align-items:flex-start;
+}
+.note .ico{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#F1EEFF;color:#5B4BD6;display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
+.note .ico svg{width:11px;height:11px}
+.note b{color:var(--ink);font-weight:700}
+.foot{margin:20px 0 0;text-align:center;font-size:11px;letter-spacing:.02em;color:#9A98B0}
+
+@media (min-width:440px){
+  .hero{padding:32px 28px 50px}
+  .title span:nth-child(1){font-size:44px}
+  .title span:nth-child(2){font-size:52px}
+  .title span:nth-child(3){font-size:64px}
+  .card{padding:26px 24px 22px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="mast"><span><b>SPECIAL EDITION</b></span><span>2026 ELEMENTARY STUDY GUIDE</span></div>
+    <div class="rule"></div>
+    <p class="eyebrow"><i></i>초등 학부모를 위한 핵심 가이드</p>
+    <h1 class="title"><span>수능 1타</span><span>초등 공부법</span><span>핵심<em>편</em></span></h1>
+    <p class="deck">1타 강사와 문해력 전문가의 조언을,<br>초등 학부모의 언어로 다시 쓴 <b>2026 공부 순서</b>.</p>
+    <div class="pills">
+      <span class="pill" style="--c:#FF8266"><i></i>국어</span>
+      <span class="pill" style="--c:#6CA8FF"><i></i>영어</span>
+      <span class="pill" style="--c:#B79CFF"><i></i>수학</span>
+      <span class="pill" style="--c:#FFD166"><i></i>사회</span>
+      <span class="pill" style="--c:#4FE0A0"><i></i>과학</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <p class="kicker">OPEN &amp; READ</p>
+    <h2>바로 열어 보기</h2>
+    <p class="desc"><b>과목별 로드맵 · 교과서 고전 · 도서 &amp; 유튜브 · 핵심편 실천 카드</b>를 한곳에 모았어요. 휴대폰에서 바로 넘겨 보거나, PDF로 저장해 두고 볼 수 있어요.</p>
+    <div class="actions">
+      <a class="btn primary" href="./elementary-top22.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>웹으로 바로 보기</a>
+      <div class="row">
+        <a class="btn secondary" href="./elementary-top22.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>PDF 바로 열기</a>
+        <a class="btn secondary warm" href="./elementary-top22.pdf" download="수능-1타-초등-공부법-핵심편.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>PDF 다운로드</a>
+      </div>
+    </div>
+    <ul class="features">
+      <li>웹 버전은 과목 필터와 진도 체크가 그대로 작동해요.</li>
+      <li>PDF는 A4로 인쇄하거나 저장해 두고 보기 좋아요.</li>
+    </ul>
+  </section>
+  <div class="note"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg></span><span>스레드·인스타 앱 안에서 다운로드가 안 열리면 우측 상단 <b>⋯</b> → <b>‘외부 브라우저로 열기’</b>를 눌러 주세요.</span></div>
+  <p class="foot">공유용 자료 · 회원가입·로그인 없이 열려요</p>
+</main>
+</body>
+</html>
