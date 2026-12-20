@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#F6FAF7">
 <title>초등 맞춤 필독서 지도 · STUDY DESK BOOK LIBRARY</title>
-<meta name="description" content="학년별 필독서부터 서점 베스트셀러·교육기관 추천도서까지 한곳에서 찾는 독서 라이브러리 제작 프롬프트. 복붙 가이드를 A4 7쪽 PDF로 바로 열어 보세요.">
+<meta name="description" content="학년별 필독서부터 서점 베스트셀러·교육기관 추천도서까지 한곳에서 찾는 독서 라이브러리 제작 프롬프트. 복붙 가이드와 우리 동네 도서관 연동 가이드를 A4 8쪽 PDF로 바로 열어 보세요.">
 <meta property="og:title" content="초등 맞춤 필독서 지도 · STUDY DESK BOOK LIBRARY">
 <meta property="og:description" content="학년별 필독서·서점별 베스트셀러·교육기관 추천도서·독서 기록까지 — 프롬프트와 입력 양식을 PDF 한 권에 담았어요.">
 <meta property="og:type" content="website">
@@ -116,6 +116,9 @@ a{color:inherit;text-decoration:none}
 .note .ico{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#E8F2EC;color:var(--forest);display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
 .note .ico svg{width:11px;height:11px}
 .note b{color:var(--ink);font-weight:700}
+.promptbox{margin:14px 0 0;padding:15px 16px;border-radius:16px;background:#F1F6EE;border:1.5px solid #A9C6B4;border-left:6px solid var(--forest-d);font-size:13.5px;line-height:1.68;font-weight:600;color:#233528;letter-spacing:-.015em}
+.promptbox b{color:var(--forest-d);font-weight:800}
+.libbadge{display:inline-flex;align-items:center;height:22px;padding:0 9px;margin-left:6px;border-radius:999px;background:#E8F2EC;color:var(--forest);font-size:10.5px;font-weight:800;letter-spacing:.02em;vertical-align:3px}
 .more{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12.5px;font-weight:700;color:var(--forest)}
 .more svg{width:13px;height:13px}
 .foot{margin:18px 0 0;text-align:center;font-size:11px;letter-spacing:.02em;color:var(--ink-3)}
@@ -141,6 +144,7 @@ a{color:inherit;text-decoration:none}
       <span class="pill" style="--c:#2F5D4A"><i></i>학년별 필독서</span>
       <span class="pill" style="--c:#6E9A82"><i></i>서점 베스트셀러</span>
       <span class="pill" style="--c:#B58A4A"><i></i>도서관 추천</span>
+      <span class="pill" style="--c:#3F745C"><i></i>도서관 연동</span>
     </div>
   </div>
 </header>
@@ -148,7 +152,7 @@ a{color:inherit;text-decoration:none}
   <section class="card">
     <p class="kicker">OPEN &amp; READ</p>
     <h2>프롬프트 PDF 바로 보기</h2>
-    <p class="desc"><b>학년별 필독서 · 서점 베스트셀러 · 교육기관 추천도서</b>를 하나로 모으는 독서 라이브러리 제작 프롬프트를 <b>A4 7쪽</b>으로 정리했어요. 휴대폰에서 바로 넘겨 보거나, PDF로 저장해 두고 복사해 붙여넣으세요.</p>
+    <p class="desc"><b>학년별 필독서 · 서점 베스트셀러 · 교육기관 추천도서</b>를 하나로 모으는 독서 라이브러리 제작 프롬프트를 <b>A4 8쪽</b>으로 정리했어요. 휴대폰에서 바로 넘겨 보거나, PDF로 저장해 두고 복사해 붙여넣으세요.</p>
     <div class="actions">
       <a class="btn primary" href="./books.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>PDF 바로 열기</a>
       <a class="btn secondary warm" href="./books.pdf" download="초등-맞춤-필독서-지도-프롬프트.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>PDF 다운로드</a>
@@ -167,7 +171,19 @@ a{color:inherit;text-decoration:none}
       <li><span class="n">02</span><div><b>프롬프트 9가지 설계</b><p>앱 디자인 · 자녀 맞춤 설정 · 메인 카테고리(학년별 필독서, 서점별 베스트셀러, 교육기관 추천도서, 유튜브 추천 채널, 독서 영상, 출처)</p></div></li>
       <li><span class="n">03</span><div><b>도서별 상세 카드 · 서점 통합 비교</b><p>도서 정보 14항목과 독서 메모, 서점별 순위 비교, 개인별 독서 관리·맞춤 추천 알고리즘</p></div></li>
       <li><span class="n">04</span><div><b>자료 수집 원칙 · 최종 완성 조건</b><p>실제 존재하는 도서만 등록하는 정확성 원칙과 최종 완성 조건 체크리스트</p></div></li>
+      <li><span class="n">05</span><div><b>부록 ② · 우리 동네 도서관 연동 가이드 (선택)</b><p>공공도서관 통합사이트를 연결해 필독서 목록의 대출 가능 여부 · 예약 대기 현황 · 반납 예정일을 한 화면에 정리하는 선택 프롬프트</p></div></li>
     </ol>
+  </section>
+
+  <section class="card">
+    <p class="kicker">BONUS · LIBRARY LINK</p>
+    <h2>우리 동네 도서관 연동<span class="libbadge">선택</span></h2>
+    <p class="desc">우리 동네 <b>공공도서관 통합사이트</b>를 피클에 연결해 두면, 필독서 목록 중 <b>대출 가능한 책 · 예약 대기 현황 · 반납 예정일</b>을 한 화면에서 확인할 수 있어요. <b>PDF 8쪽 부록</b>에 같은 내용이 들어 있어요.</p>
+    <div class="promptbox">내 동네 공공도서관 통합사이트(<b>[사이트 주소]</b>)를 연결해서, 위 필독서 목록 중 대출 가능한 책·예약 대기 현황·반납 예정일을 한 화면에 정리해 줘. (비밀번호는 채팅 말고 보안 입력창으로만 저장해 줘.)</div>
+    <ul class="features">
+      <li><b>[사이트 주소]만 바꿔서 복사</b> — 내 동네 공공도서관 통합사이트 주소를 넣으면 어느 지역에서도 그대로 쓸 수 있어요.</li>
+      <li><b>비밀번호는 보안 입력창에만</b> — 로그인 정보는 채팅에 적지 말고, 안내가 뜨면 보안 입력창에 저장하세요.</li>
+    </ul>
   </section>
 
   <div class="note"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg></span><span>스레드·인스타 앱 안에서 다운로드가 안 열리면 우측 상단 <b>⋯</b> → <b>‘외부 브라우저로 열기’</b>를 눌러 주세요.</span></div>
