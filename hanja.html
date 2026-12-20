@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF5E8">
+<title>HANJA WORLD · 초등 한자 학습관 프롬프트</title>
+<meta name="description" content="급수별 한자 카드부터 그림으로 배우는 제자원리 카드, 재미있는 한자 영상, 따라쓰기·퀴즈·복습까지 한곳에 담는 초등 한자 학습 앱 제작 프롬프트. 복붙 가이드를 A4 7쪽 PDF로 바로 열어 보세요.">
+<meta property="og:title" content="HANJA WORLD · 초등 한자 학습관 프롬프트">
+<meta property="og:description" content="급수별 한자 카드·그림 원리 카드·한자 영상·따라쓰기와 퀴즈 — 올인원 프롬프트를 PDF 한 권에 담았어요.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/hanja.html">
+<style>
+:root{
+  --ink:#2C241A;
+  --ink-2:#6B5B45;
+  --ink-3:#9A8A72;
+  --line:#EFE3CF;
+  --line-2:#E0CEAF;
+  --bg:#FBF5E8;
+  --surface:#FFFFFF;
+  --forest:#2F5D4A;
+  --forest-d:#234838;
+  --coral:#C2582C;
+  --coral-d:#9A3F1A;
+  --gold:#B58A4A;
+  --maxw:460px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.62;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+
+/* ---------- header : warm cream magazine cover, forest + coral accent ---------- */
+.hero{
+  position:relative;max-width:var(--maxw);margin:0 auto;padding:26px 22px 50px;overflow:hidden;
+  background:
+    radial-gradient(74% 62% at 102% 0%,  rgba(194,88,44,.13) 0%, rgba(194,88,44,0) 62%),
+    radial-gradient(60% 52% at -4% 100%, rgba(47,93,74,.09) 0%, rgba(47,93,74,0) 64%),
+    linear-gradient(180deg,#FFFFFF 0%,#FFFCF5 100%);
+  border-bottom:1px solid var(--line);
+  border-radius:0 0 30px 30px;
+  box-shadow:0 18px 38px -30px rgba(110,72,30,.38);
+}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;
+  background:linear-gradient(90deg,#2F5D4A 0%,#4B8168 40%,#D08A4B 100%)}
+.hero::after{content:"";position:absolute;width:300px;height:300px;right:-150px;top:-150px;border-radius:50%;
+  border:1px solid rgba(194,88,44,.12);pointer-events:none}
+.hero-in{position:relative;z-index:1}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--ink-3);white-space:nowrap}
+.mast b{font-weight:800;color:var(--forest)}
+.rule{height:1px;margin-top:12px;background:linear-gradient(90deg,rgba(47,93,74,.45) 0%,rgba(194,88,44,.20) 55%,rgba(47,93,74,0) 100%)}
+.eyebrow{display:flex;align-items:center;gap:9px;margin:22px 0 0;font-size:12.5px;font-weight:700;color:var(--forest);line-height:1.4}
+.eyebrow i{width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,#2F5D4A,#D08A4B)}
+.title{margin:10px 0 0;display:flex;flex-direction:column;font-weight:800;line-height:1.02;letter-spacing:-.045em;color:var(--ink)}
+.title span{display:block;white-space:nowrap}
+.title span:nth-child(1){font-size:34px;color:var(--ink-2)}
+.title span:nth-child(2){font-size:44px;margin-top:5px}
+.title em{font-style:normal;background:linear-gradient(100deg,#9A3F1A 0%,#C2582C 48%,#D98A4E 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.deck{margin:18px 0 0;font-size:14px;line-height:1.66;font-weight:500;color:var(--ink-2)}
+.deck b{font-weight:700;color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 11px;border-radius:999px;
+  background:#fff;border:1px solid var(--line-2);
+  box-shadow:0 4px 12px -8px rgba(110,72,30,.35);
+  font-size:12.5px;font-weight:700;color:var(--ink);white-space:nowrap}
+.pill i{display:block;width:7px;height:7px;border-radius:50%;background:var(--c)}
+
+/* ---------- cards ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px 44px}
+.card{
+  position:relative;margin-top:-26px;background:var(--surface);
+  border:1px solid var(--line);border-radius:24px;padding:24px 20px 20px;
+  box-shadow:0 16px 36px rgba(110,72,30,.09),0 1px 2px rgba(110,72,30,.05);
+}
+.card + .card{margin-top:14px}
+.kicker{margin:0 0 4px;font-size:10.5px;font-weight:800;letter-spacing:.24em;color:var(--coral);line-height:1.4}
+.card h2{margin:0 0 8px;font-size:22px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+.desc{margin:0 0 18px;font-size:14px;line-height:1.68;color:var(--ink-2)}
+.desc b{color:var(--ink);font-weight:700}
+.actions{display:grid;gap:8px}
+.row{display:flex;gap:8px}
+.row .btn{flex:1 1 0;min-width:0;padding-left:8px;padding-right:8px;font-size:13.5px;white-space:nowrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 16px;
+  border-radius:15px;font-size:15px;font-weight:800;letter-spacing:-.02em;text-align:center;
+  transition:transform .12s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+.btn.primary{color:#fff;background:linear-gradient(135deg,#234838 0%,#2F5D4A 52%,#B55A2E 100%);box-shadow:0 12px 22px -14px rgba(72,52,24,.85)}
+.btn.secondary{color:var(--ink);background:#fff;border:1.5px solid var(--line-2)}
+.btn.secondary.warm{color:var(--coral-d);border-color:#EBCBAE;background:#FFF6EC}
+.features{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:7px}
+.features li{position:relative;padding-left:15px;font-size:12.5px;line-height:1.58;color:var(--ink-2)}
+.features li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#C2582C,#E2A263)}
+.features b{color:var(--ink);font-weight:700}
+
+/* ---------- contents ---------- */
+.toc{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.toc li{display:flex;gap:12px;align-items:flex-start}
+.toc .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:11px;
+  background:#FBEFE1;color:var(--coral-d);font-size:12px;font-weight:800;letter-spacing:.02em}
+.toc b{display:block;font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45;letter-spacing:-.02em}
+.toc p{margin:2px 0 0;font-size:12px;line-height:1.58;color:var(--ink-2)}
+
+/* ---------- note / foot ---------- */
+.note{
+  margin-top:14px;padding:13px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  font-size:12.5px;line-height:1.6;color:var(--ink-2);display:flex;gap:9px;align-items:flex-start;
+}
+.note .ico{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#FBEFE1;color:var(--coral);display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
+.note .ico svg{width:11px;height:11px}
+.note b{color:var(--ink);font-weight:700}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12.5px;font-weight:700;color:var(--forest)}
+.more svg{width:13px;height:13px}
+.foot{margin:18px 0 0;text-align:center;font-size:11px;letter-spacing:.02em;color:var(--ink-3)}
+
+@media (min-width:440px){
+  .hero{padding:32px 28px 54px}
+  .title span:nth-child(1){font-size:38px}
+  .title span:nth-child(2){font-size:52px}
+  .card{padding:26px 24px 22px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="mast"><span><b>STUDY DESK</b> · HANJA WORLD</span><span>PROMPT 2026</span></div>
+    <div class="rule"></div>
+    <p class="eyebrow"><i></i>초등 학부모를 위한 한자 학습 가이드</p>
+    <h1 class="title"><span>초등 한자 학습관</span><span>HANJA <em>WORLD</em></span></h1>
+    <p class="deck">8급 50자부터 4급 1,000자까지 — <b>급수별 한자 카드</b>와 그림으로 배우는 <b>제자원리 카드</b>, 재미있는 한자 영상과 따라쓰기·퀴즈를 한 화면에 담는 학습 앱 제작 프롬프트.</p>
+    <div class="pills">
+      <span class="pill" style="--c:#2F5D4A"><i></i>급수별 한자 카드</span>
+      <span class="pill" style="--c:#C2582C"><i></i>그림 원리 카드</span>
+      <span class="pill" style="--c:#B58A4A"><i></i>한자 영상 모음</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <p class="kicker">OPEN &amp; READ</p>
+    <h2>프롬프트 PDF 바로 보기</h2>
+    <p class="desc"><b>급수별 한자 카드 · 그림으로 배우는 원리 카드 · 재미있는 한자 영상</b>까지 — 초등 한자 학습 앱 HANJA WORLD를 만드는 올인원 프롬프트를 <b>A4 7쪽</b>으로 정리했어요. 휴대폰에서 바로 넘겨 보거나, PDF로 저장해 두고 복사해 붙여넣으세요.</p>
+    <div class="actions">
+      <a class="btn primary" href="./hanja.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>PDF 바로 보기</a>
+      <a class="btn secondary warm" href="./hanja.pdf" download="HANJA-WORLD-초등-한자-학습-프롬프트.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>PDF 다운로드</a>
+    </div>
+    <ul class="features">
+      <li><b>그대로 복사하는 프롬프트</b> — ‘프롬프트 시작’부터 ‘프롬프트 끝’까지 그대로 붙여넣으면 돼요.</li>
+      <li><b>[우리 아이 맞춤 정보] 10개 항목</b> — 호칭·나이·학년·시작 단계·목표 급수·관심 주제를 먼저 적어 두는 부록 양식.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <p class="kicker">CONTENTS</p>
+    <h2>PDF 한 권에 담긴 것</h2>
+    <ol class="toc">
+      <li><span class="n">01</span><div><b>쓰는 법 &amp; 우리 아이 맞춤 정보</b><p>3단계 사용법과 부록 10개 항목 — 호칭·나이·학년·한자 시작 단계·목표 급수·관심 주제·좋아하는 영상·하루 학습 시간·글자 보기 방식·어려워하는 부분·부모님이 챙기고 싶은 것</p></div></li>
+      <li><span class="n">02</span><div><b>프롬프트 9가지 설계</b><p>역할과 말투 · 앱 개요와 화면 구성 · 한자 급수별 카드 · 그림으로 배우는 원리 카드 · 재미있는 추천 영상 모음 · 따라쓰기·퀴즈·복습 · 부모님 체크 포인트 · 정확성·안전 원칙 · 미니앱으로 만들기</p></div></li>
+      <li><span class="n">03</span><div><b>급수별 한자 카드 · 그림 원리 카드</b><p>8급 50자·7급 100자·6급 150자(누적 300자), 5급 200자·4급 500자(누적 1,000자), 3급·한문·고전까지 — 옛 그림 → 옛 한자 → 지금의 한자 3단계 원리와 뜻 조각, 대표 교과 어휘</p></div></li>
+      <li><span class="n">04</span><div><b>영상 · 따라쓰기 · 부모님 체크 포인트</b><p>이야기형 한자 애니메이션·한자 노래(5분 이상), 획순 따라쓰기, 4지선다 5문항 퀴즈, 오늘의 한자 5개 복습 체크리스트, 진행률·시청 기록 대시보드</p></div></li>
+    </ol>
+  </section>
+
+  <div class="note"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg></span><span>스레드·인스타 앱 안에서 다운로드가 안 열리면 우측 상단 <b>⋯</b> → <b>‘외부 브라우저로 열기’</b>를 눌러 주세요.</span></div>
+
+  <a class="more" href="./index.html">다른 자료 보기 · 수능 1타 초등 공부법 핵심편 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  <p class="foot">공유용 자료 · 회원가입·로그인 없이 열려요</p>
+</main>
+</body>
+</html>
