@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F4F7FB">
+<title>STUDY DESK 성장기록 플랫폼 · 유아~고등 맞춤 학습 기록 프롬프트</title>
+<meta name="description" content="독서 기록부터 문제집 진도·학습 습관·성장 리포트까지, 유아부터 고3까지 이어지는 학습 기록 플랫폼을 만드는 세팅 프롬프트. 1~20번 전문을 A4 13쪽 PDF로 바로 열어 보세요.">
+<meta property="og:title" content="STUDY DESK 성장기록 플랫폼 · 세팅 프롬프트">
+<meta property="og:description" content="독서 기록·문제집·학습 습관·성장 리포트까지 한곳에 — 1~20번 프롬프트 전문과 우리 아이 프로필 양식을 PDF 한 권에 담았어요.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/study-desk.html">
+<style>
+:root{
+  --ink:#16202E;
+  --ink-2:#4E5D73;
+  --ink-3:#8391A6;
+  --line:#E2E8F1;
+  --line-2:#C7D3E3;
+  --bg:#F4F7FB;
+  --surface:#FFFFFF;
+  --navy:#22385A;
+  --navy-d:#17273F;
+  --slate:#5E7FA8;
+  --maxw:460px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.62;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+
+/* ---------- header : clean white magazine cover, deep slate/navy accent ---------- */
+.hero{
+  position:relative;max-width:var(--maxw);margin:0 auto;padding:26px 22px 50px;overflow:hidden;
+  background:
+    radial-gradient(74% 62% at 102% 0%,  rgba(94,127,168,.18) 0%, rgba(94,127,168,0) 62%),
+    radial-gradient(60% 52% at -4% 100%, rgba(34,56,90,.09) 0%, rgba(34,56,90,0) 64%),
+    linear-gradient(180deg,#FFFFFF 0%,#FBFCFE 100%);
+  border-bottom:1px solid var(--line);
+  border-radius:0 0 30px 30px;
+  box-shadow:0 18px 38px -30px rgba(23,39,63,.38);
+}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;
+  background:linear-gradient(90deg,#17273F 0%,#2A4468 40%,#8AA9CC 100%)}
+.hero::after{content:"";position:absolute;width:300px;height:300px;right:-150px;top:-150px;border-radius:50%;
+  border:1px solid rgba(34,56,90,.10);pointer-events:none}
+.hero-in{position:relative;z-index:1}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--ink-3);white-space:nowrap}
+.mast b{font-weight:800;color:var(--navy)}
+.rule{height:1px;margin-top:12px;background:linear-gradient(90deg,rgba(34,56,90,.45) 0%,rgba(34,56,90,.14) 55%,rgba(34,56,90,0) 100%)}
+.eyebrow{display:flex;align-items:center;gap:9px;margin:22px 0 0;font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.4}
+.eyebrow i{width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,#22385A,#8AA9CC)}
+.title{margin:10px 0 0;display:flex;flex-direction:column;font-weight:800;line-height:1.02;letter-spacing:-.045em;color:var(--ink)}
+.title span{display:block;white-space:nowrap}
+.title span:nth-child(1){font-size:36px;color:var(--ink-2)}
+.title span:nth-child(2){font-size:48px;margin-top:4px}
+.title em{font-style:normal;background:linear-gradient(100deg,#17273F 0%,#22385A 48%,#5E7FA8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.deck{margin:18px 0 0;font-size:14px;line-height:1.66;font-weight:500;color:var(--ink-2)}
+.deck b{font-weight:700;color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 11px;border-radius:999px;
+  background:#fff;border:1px solid var(--line-2);
+  box-shadow:0 4px 12px -8px rgba(23,39,63,.38);
+  font-size:12.5px;font-weight:700;color:var(--ink);white-space:nowrap}
+.pill i{display:block;width:7px;height:7px;border-radius:50%;background:var(--c)}
+
+/* ---------- cards ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px 44px}
+.card{
+  position:relative;margin-top:-26px;background:var(--surface);
+  border:1px solid var(--line);border-radius:24px;padding:24px 20px 20px;
+  box-shadow:0 16px 36px rgba(23,39,63,.09),0 1px 2px rgba(23,39,63,.05);
+}
+.card + .card{margin-top:14px}
+.kicker{margin:0 0 4px;font-size:10.5px;font-weight:800;letter-spacing:.24em;color:var(--navy);line-height:1.4}
+.card h2{margin:0 0 8px;font-size:22px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+.desc{margin:0 0 18px;font-size:14px;line-height:1.68;color:var(--ink-2)}
+.desc b{color:var(--ink);font-weight:700}
+.actions{display:grid;gap:8px}
+.row{display:flex;gap:8px}
+.row .btn{flex:1 1 0;min-width:0;padding-left:8px;padding-right:8px;font-size:13.5px;white-space:nowrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 16px;
+  border-radius:15px;font-size:15px;font-weight:800;letter-spacing:-.02em;text-align:center;
+  transition:transform .12s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+.btn.primary{color:#fff;background:linear-gradient(135deg,#17273F 0%,#22385A 55%,#3F5F8A 100%);box-shadow:0 12px 22px -14px rgba(23,39,63,.9)}
+.btn.secondary{color:var(--ink);background:#fff;border:1.5px solid var(--line-2)}
+.btn.secondary.cool{color:var(--navy-d);border-color:#BFD0E4;background:#F1F6FB}
+.features{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:7px}
+.features li{position:relative;padding-left:15px;font-size:12.5px;line-height:1.58;color:var(--ink-2)}
+.features li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#22385A,#8AA9CC)}
+.features b{color:var(--ink);font-weight:700}
+
+/* ---------- contents ---------- */
+.toc{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.toc li{display:flex;gap:12px;align-items:flex-start}
+.toc .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:11px;
+  background:#E8EEF6;color:var(--navy);font-size:12px;font-weight:800;letter-spacing:.02em}
+.toc b{display:block;font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45;letter-spacing:-.02em}
+.toc p{margin:2px 0 0;font-size:12px;line-height:1.58;color:var(--ink-2)}
+
+/* ---------- note / foot ---------- */
+.note{
+  margin-top:14px;padding:13px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  font-size:12.5px;line-height:1.6;color:var(--ink-2);display:flex;gap:9px;align-items:flex-start;
+}
+.note .ico{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#E8EEF6;color:var(--navy);display:inline-flex;align-items:center;justify-content:center;margin-top:2px}
+.note .ico svg{width:11px;height:11px}
+.note b{color:var(--ink);font-weight:700}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:12.5px;font-weight:700;color:var(--navy)}
+.more svg{width:13px;height:13px}
+.foot{margin:18px 0 0;text-align:center;font-size:11px;letter-spacing:.02em;color:var(--ink-3)}
+
+@media (min-width:440px){
+  .hero{padding:32px 28px 54px}
+  .title span:nth-child(1){font-size:40px}
+  .title span:nth-child(2){font-size:54px}
+  .card{padding:26px 24px 22px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="mast"><span><b>STUDY DESK</b> · 성장기록</span><span>PROMPT 2026</span></div>
+    <div class="rule"></div>
+    <p class="eyebrow"><i></i>유아~고등 학부모를 위한 성장기록 가이드</p>
+    <h1 class="title"><span>우리 아이</span><span>성장기록 <em>데스크</em></span></h1>
+    <p class="deck">독서 기록부터 문제집 진도·학습 습관·성장 리포트까지,<br><b>유아부터 고3까지 이어지는 학습 기록</b>을 한곳에 모으는 세팅 프롬프트.</p>
+    <div class="pills">
+      <span class="pill" style="--c:#22385A"><i></i>독서 기록 100권</span>
+      <span class="pill" style="--c:#5E7FA8"><i></i>문제집·교과</span>
+      <span class="pill" style="--c:#B58A4A"><i></i>성장 리포트</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <p class="kicker">OPEN &amp; READ</p>
+    <h2>프롬프트 PDF 바로 보기</h2>
+    <p class="desc"><b>1~20번 섹션 전문</b>을 담은 성장기록 플랫폼 세팅 프롬프트를 <b>A4 13쪽</b>으로 정리했어요. 휴대폰에서 바로 넘겨 보거나, PDF로 저장해 두고 복사해 붙여넣으세요.</p>
+    <div class="actions">
+      <a class="btn primary" href="./study-desk.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>PDF 바로 보기</a>
+      <a class="btn secondary cool" href="./study-desk.pdf" download="STUDY-DESK-성장기록-프롬프트.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>PDF 다운로드</a>
+    </div>
+    <ul class="features">
+      <li><b>그대로 복사하는 1~20번 프롬프트</b> — 역할과 제작 목적부터 제작 완료 기준까지, 순서대로 붙여넣으면 돼요.</li>
+      <li><b>19번 ‘우리 아이 프로필’ 빈 양식</b> — 이름·학년·독서 기록·관심 분야를 우리 아이에 맞게 채워 넣는 자리예요.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <p class="kicker">CONTENTS</p>
+    <h2>PDF 한 권에 담긴 것</h2>
+    <ol class="toc">
+      <li><span class="n">01</span><div><b>기초 설계 · 대시보드</b><p>역할과 제작 목적 · 학생 프로필 및 최초 입력 · 메인 대시보드 (1~3번)</p></div></li>
+      <li><span class="n">02</span><div><b>독서 기록 &amp; 독후 활동</b><p>독서 기록 시스템 · 독서 분야 7가지 분류 · 독후 활동 및 그림 그리기 · 하브루타 독서교육 · 엄마를 위한 독서 가이드 (4~8번)</p></div></li>
+      <li><span class="n">03</span><div><b>로드맵 · 학습 관리</b><p>학년별 필독서 및 사서 추천도서 · 문제집 및 교과 학습 관리 · 학생 흥미 및 학습 성향 분석 · 유아~고3 역산 로드맵 · 역산 계산 규칙 · 데이터 누락 방어 규칙 (9~14번)</p></div></li>
+      <li><span class="n">04</span><div><b>자동화 &amp; 완성 기준</b><p>주간 맞춤 루틴 자동 생성 · 성장 리포트 · 앱의 실제 기능 구현 · 최종 출력 규칙 · 우리 아이 프로필 빈 양식 · 제작 완료 기준 (15~20번)</p></div></li>
+    </ol>
+  </section>
+
+  <div class="note"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg></span><span>스레드·인스타 앱 안에서 다운로드가 안 열리면 우측 상단 <b>⋯</b> → <b>‘외부 브라우저로 열기’</b>를 눌러 주세요.</span></div>
+
+  <a class="more" href="./index.html">다른 자료 보기 · 수능 1타 초등 공부법 핵심편 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  <p class="foot">공유용 자료 · 회원가입·로그인 없이 열려요</p>
+</main>
+</body>
+</html>
