@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#223B60">
 <title>📚 공부 자료방 · 겨울방학 한국사 30일</title>
-<meta name="description" content="사진과 이야기로 만나는 무료 한국사 학습자료 — 저학년용·고학년용·벽 부착용 연표와 지도·학부모용 정답과 해설집 PDF.">
+<meta name="description" content="사진과 이야기로 만나는 무료 한국사 학습자료 — 영상 QR 포함판과 QR 없는 깔끔판(저학년용·고학년용), 전체 연표와 지도, 학부모용 정답과 해설집 PDF.">
 <meta property="og:title" content="📚 공부 자료방 · 겨울방학 한국사 30일">
-<meta property="og:description" content="무료 한국사 학습자료 4종 — 저학년용·고학년용·벽 부착용 연표와 지도·학부모용 정답과 해설집.">
+<meta property="og:description" content="무료 한국사 학습자료 — 영상 QR 포함·QR 없는 깔끔용(저학년용·고학년용), 전체 연표와 지도, 정답과 해설집.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://study-notes-kr.github.io/study-guides/history.html">
 <meta property="og:image" content="https://study-notes-kr.github.io/study-guides/history-cover.jpg">
@@ -56,6 +56,14 @@ h1 .ico{font-size:.9em;line-height:1;letter-spacing:0}
 .sec{margin-top:30px}
 .sec h2{margin:0;font-family:var(--serif);font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.35}
 
+/* ---------- groups ---------- */
+.sec.group{margin-top:26px}
+.sec.group:first-child{margin-top:2px}
+.group-head{display:flex;align-items:center;gap:8px;margin:0 4px 12px}
+.group-head h2{margin:0;font-family:var(--serif);font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.3;white-space:nowrap}
+.group-sub{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;background:rgba(30,47,78,.065);color:var(--ink-2);font-size:10.5px;font-weight:800;letter-spacing:.01em;line-height:1.55;white-space:nowrap}
+.group-head::after{content:"";flex:1;height:1px;min-width:10px;background:linear-gradient(90deg,var(--line-2),rgba(212,194,162,0))}
+
 /* ---------- cards ---------- */
 .cards{display:grid;gap:13px}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:16px 16px 16px;
@@ -84,6 +92,11 @@ h1 .ico{font-size:.9em;line-height:1;letter-spacing:0}
 .dl.upper{color:#FFF9EE;background:linear-gradient(135deg,#1D3558 0%,#2A4B77 58%,#3B5F8E 100%);box-shadow:0 14px 24px -16px rgba(29,53,88,.9)}
 .dl.wall{color:#F4FBF6;background:linear-gradient(135deg,#2C574A 0%,#3E6E5D 60%,#4B7C6B 100%);box-shadow:0 14px 24px -16px rgba(44,87,74,.9)}
 .dl.guide{color:#F7F8FA;background:linear-gradient(135deg,#3D454F 0%,#5B6470 62%,#6F7A87 100%);box-shadow:0 14px 24px -16px rgba(61,69,79,.9)}
+/* QR 없는 깔끔용 — 점선 카드 + 테두리 버튼 */
+.card.quiet{background:var(--paper-2);border-style:dashed;border-color:var(--line-2);box-shadow:none}
+.card.quiet .num{background:var(--accent-tint);color:var(--accent-d);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.dl.quiet{color:var(--accent-d);background:var(--surface);border:1.5px solid var(--accent);box-shadow:none}
+.dl.quiet .dl-ico{background:var(--accent-tint);border-color:transparent}
 .hint{margin:10px 2px 0;font-size:11px;line-height:1.55;color:var(--ink-3)}
 
 /* ---------- photo previews ---------- */
@@ -138,68 +151,119 @@ h1 .ico{font-size:.9em;line-height:1;letter-spacing:0}
 <div class="divider" aria-hidden="true">✦</div>
 
 <main class="body">
-  <div class="cards">
-  <article class="card lower">
-    <div class="card-head">
-      <span class="num" aria-hidden="true">①</span>
-      <div class="card-title">
-        <p class="tag">저학년용 · 초1~3</p>
-        <h3>겨울방학 한국사 30일</h3>
-      </div>
+  <section class="sec group" aria-labelledby="g-qr">
+    <div class="group-head">
+      <h2 id="g-qr">영상 QR 포함</h2>
+      <span class="group-sub">바로 찍어 보기</span>
     </div>
-    <p class="lead">하루 한 장, 큰 글씨로 읽고 풀어요.</p>
-    <a class="dl lower" href="./history-30days-lower.pdf" download="겨울방학-한국사-30일-저학년.pdf">
-      <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
-      <span class="dl-txt"><b>PDF 다운로드</b></span>
-      <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
-    </a>
-  </article>
-  <article class="card upper">
-    <div class="card-head">
-      <span class="num" aria-hidden="true">②</span>
-      <div class="card-title">
-        <p class="tag">고학년용 · 초4~6</p>
-        <h3>겨울방학 한국사 30일</h3>
+    <div class="cards">
+    <article class="card lower">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">①</span>
+        <div class="card-title">
+          <p class="tag">저학년용 · 초1~3</p>
+          <h3>겨울방학 한국사 30일</h3>
+        </div>
       </div>
-    </div>
-    <p class="lead">인물·사건·유물 중심 이야기와 사진으로 깊이 있게.</p>
-    <a class="dl upper" href="./history-30days-upper.pdf" download="겨울방학-한국사-30일-고학년.pdf">
-      <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
-      <span class="dl-txt"><b>PDF 다운로드</b></span>
-      <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
-    </a>
-  </article>
-  <article class="card wall">
-    <div class="card-head">
-      <span class="num" aria-hidden="true">③</span>
-      <div class="card-title">
-        <p class="tag">벽 부착용</p>
-        <h3>한국사 전체 연표 · 핵심 지도</h3>
+      <p class="lead">하루 한 장, 큰 글씨로 읽고 풀어요.</p>
+      <a class="dl lower" href="./history-30days-lower.pdf" download="겨울방학-한국사-30일-저학년.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
+    <article class="card upper">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">②</span>
+        <div class="card-title">
+          <p class="tag">고학년용 · 초4~6</p>
+          <h3>겨울방학 한국사 30일</h3>
+        </div>
       </div>
+      <p class="lead">인물·사건·유물 중심 이야기와 사진으로 깊이 있게.</p>
+      <a class="dl upper" href="./history-30days-upper.pdf" download="겨울방학-한국사-30일-고학년.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
     </div>
-    <p class="lead">벽에 붙여 두고 늘 눈에 보는 연표와 지도.</p>
-    <a class="dl wall" href="./history-timeline.pdf" download="한국사-전체-연표-핵심지도.pdf">
-      <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
-      <span class="dl-txt"><b>PDF 다운로드</b></span>
-      <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
-    </a>
-  </article>
-  <article class="card guide">
-    <div class="card-head">
-      <span class="num" aria-hidden="true">④</span>
-      <div class="card-title">
-        <p class="tag">학부모용</p>
-        <h3>정답 및 해설집</h3>
+  </section>
+  <section class="sec group" aria-labelledby="g-noqr">
+    <div class="group-head">
+      <h2 id="g-noqr">QR 없는 깔끔용</h2>
+      <span class="group-sub">필기·인쇄 집중</span>
+    </div>
+    <div class="cards">
+    <article class="card lower quiet">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">③</span>
+        <div class="card-title">
+          <p class="tag">저학년용 · 초1~3</p>
+          <h3>겨울방학 한국사 30일</h3>
+        </div>
       </div>
+      <p class="lead">하루 한 장, 큰 글씨로 읽고 풀어요.</p>
+      <a class="dl lower quiet" href="./history-30days-lower-noqr.pdf" download="겨울방학-한국사-30일-저학년-QR없음.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
+    <article class="card upper quiet">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">④</span>
+        <div class="card-title">
+          <p class="tag">고학년용 · 초4~6</p>
+          <h3>겨울방학 한국사 30일</h3>
+        </div>
+      </div>
+      <p class="lead">인물·사건·유물 중심 이야기와 사진으로 깊이 있게.</p>
+      <a class="dl upper quiet" href="./history-30days-upper-noqr.pdf" download="겨울방학-한국사-30일-고학년-QR없음.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
     </div>
-    <p class="lead">정답과 한 줄 해설, 아이 지도 팁.</p>
-    <a class="dl guide" href="./history-guide.pdf" download="학부모용-정답-및-해설집.pdf">
-      <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
-      <span class="dl-txt"><b>PDF 다운로드</b></span>
-      <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
-    </a>
-  </article>
-  </div>
+  </section>
+  <section class="sec group" aria-labelledby="g-common">
+    <div class="group-head">
+      <h2 id="g-common">공통 자료</h2>
+    </div>
+    <div class="cards">
+    <article class="card wall">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">⑤</span>
+        <div class="card-title">
+          <p class="tag">벽 부착용</p>
+          <h3>한국사 전체 연표 · 핵심 지도</h3>
+        </div>
+      </div>
+      <p class="lead">벽에 붙여 두고 늘 눈에 보는 연표와 지도.</p>
+      <a class="dl wall" href="./history-timeline.pdf" download="한국사-전체-연표-핵심지도.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
+    <article class="card guide">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">⑥</span>
+        <div class="card-title">
+          <p class="tag">학부모용</p>
+          <h3>정답 및 해설집</h3>
+        </div>
+      </div>
+      <p class="lead">정답과 한 줄 해설, 아이 지도 팁.</p>
+      <a class="dl guide" href="./history-guide.pdf" download="학부모용-정답-및-해설집.pdf">
+        <span class="dl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+        <span class="dl-txt"><b>PDF 다운로드</b></span>
+        <span class="dl-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+      </a>
+    </article>
+    </div>
+  </section>
   <p class="hint">버튼을 누르면 PDF가 바로 받아집니다 · 회원가입 없이 무료</p>
 
   <section class="sec" aria-labelledby="shots-title">
