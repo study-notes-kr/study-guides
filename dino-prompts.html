@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0F1419">
+<title>한국사 최강 생물 탐험대 · 초정밀 실사 프롬프트</title>
+<meta name="description" content="초등 고학년을 위한 한국사 최강 생물 탐험대 — 초정밀 실사 프롬프트 모음. 공룡·상어·바다 생태계·3종 올인원 4가지 프롬프트를 원터치로 복사해 바로 시작하세요.">
+<meta property="og:title" content="한국사 최강 생물 탐험대 · 초정밀 실사 프롬프트">
+<meta property="og:description" content="초등 고학년을 위한 한국사 최강 생물 탐험대 — 초정밀 실사 프롬프트 모음. 공룡·상어·바다 생태계·3종 올인원 4가지 프롬프트를 원터치로 복사해 바로 시작하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-notes-kr.github.io/study-guides/dino-prompts.html">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/dino-prompts.html">
+<style>
+:root{
+  --bg:#0B0F14; --bg2:#0F1419; --bg3:#161D26; --bg4:#1C2530;
+  --ink:#EEF3F9; --ink2:#B8C5D5; --ink3:#7E8DA1;
+  --line:rgba(148,163,184,.16); --line-gold:rgba(212,168,67,.30);
+  --gold:#D4A843; --gold-hi:#F2D389; --gold-dk:#8C6A1F;
+  --cyan:#22D3EE; --crimson:#DC2626;
+  --maxw:480px;
+  --font:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:
+  radial-gradient(120% 520px at 50% -90px, rgba(212,168,67,.17) 0%, rgba(212,168,67,0) 70%),
+  radial-gradient(90% 460px at 104% 16%, rgba(34,211,238,.08) 0%, rgba(34,211,238,0) 70%),
+  radial-gradient(80% 420px at -6% 62%, rgba(220,38,38,.07) 0%, rgba(220,38,38,0) 70%),
+  var(--bg);
+  color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.62;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(148,163,184,.045) 1px, transparent 1px),linear-gradient(90deg, rgba(148,163,184,.045) 1px, transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.35) 40%, rgba(0,0,0,.12) 100%);
+  mask-image:linear-gradient(180deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.35) 40%, rgba(0,0,0,.12) 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg, rgba(255,255,255,.014) 0 1px, rgba(255,255,255,0) 1px 3px)}
+a{color:inherit;text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:22px 20px 2px}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9.5px;font-weight:800;letter-spacing:.2em;color:var(--ink3);white-space:nowrap}
+.hero-top b{color:var(--gold);font-weight:800}
+.hero-rule{height:1px;margin-top:12px;background:linear-gradient(90deg, rgba(212,168,67,.65) 0%, rgba(34,211,238,.35) 55%, rgba(34,211,238,0) 100%)}
+.eyebrow{display:flex;align-items:center;gap:8px;margin:16px 0 0;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--cyan);line-height:1.4}
+.eyebrow i{display:block;width:20px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),rgba(34,211,238,0))}
+h1{margin:10px 0 0;font-size:clamp(31px,9.2vw,41px);line-height:1.1;letter-spacing:-.05em;font-weight:900;color:#F5F8FC;text-shadow:0 2px 24px rgba(212,168,67,.18)}
+h1 .l2{display:block;margin-top:8px;font-size:.62em;letter-spacing:-.035em;font-weight:900;
+  background:linear-gradient(100deg,#F8E9BC 0%,#D4A843 48%,#9A7422 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.deck{margin:12px 0 0;font-size:13.5px;line-height:1.66;color:var(--ink2);font-weight:500}
+.deck b{color:#E9DDB9;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:5px;height:29px;padding:0 10px;border-radius:999px;border:1px solid rgba(212,168,67,.26);background:rgba(22,29,38,.82);font-size:11px;font-weight:700;color:#DFCB96;white-space:nowrap}
+.chip.cy{border-color:rgba(34,211,238,.26);color:#A6EDF7;background:rgba(34,211,238,.07)}
+
+/* ---------- tabs ---------- */
+.tabbar{position:sticky;top:0;z-index:30;max-width:var(--maxw);margin:14px auto 0;padding:6px 14px 8px;
+  background:linear-gradient(180deg, rgba(11,15,20,.97) 0%, rgba(11,15,20,.9) 72%, rgba(11,15,20,0) 100%);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:5px;border-radius:17px;border:1px solid var(--line);background:rgba(16,22,30,.94);box-shadow:0 16px 34px -20px #000}
+.tab{appearance:none;-webkit-appearance:none;border:1px solid transparent;border-radius:12px;background:transparent;color:var(--ink2);
+  min-height:52px;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  font-family:inherit;font-size:12px;font-weight:800;letter-spacing:-.02em;line-height:1.15;cursor:pointer;transition:background .15s ease,color .15s ease}
+.tab .ic{font-size:17px;line-height:1.1}
+.tab .n{font-size:9.5px;font-weight:700;color:var(--ink3);letter-spacing:0}
+.tab[aria-selected="true"]{color:#1B1405;background:linear-gradient(135deg,#F7E3A6 0%,#D4A843 55%,#B18427 100%);border-color:rgba(255,236,184,.6);
+  box-shadow:0 0 0 1px rgba(212,168,67,.25), 0 8px 20px -10px rgba(212,168,67,.75), inset 0 1px 0 rgba(255,255,255,.55)}
+.tab[aria-selected="true"] .n{color:#4B3708}
+.tab:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+
+/* ---------- panels & card ---------- */
+main{position:relative;z-index:1;max-width:var(--maxw);margin:4px auto 0;padding:4px 14px 132px}
+.panel{animation:rise .26s ease both}
+.panel[hidden]{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{position:relative;border-radius:22px;border:1px solid var(--line-gold);overflow:hidden;
+  background:linear-gradient(165deg,#1A222D 0%,#121922 46%,#0E141B 100%);
+  box-shadow:0 34px 64px -34px #000, inset 0 1px 0 rgba(255,255,255,.055)}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#D4A843 0%,#22D3EE 46%,#DC2626 100%)}
+.card::after{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle, rgba(212,168,67,.17) 0%, rgba(212,168,67,0) 68%)}
+.card-in{position:relative;padding:18px 16px 16px}
+.p-index{margin:0;font-size:10.5px;font-weight:800;letter-spacing:.2em;color:var(--gold);line-height:1.4}
+.p-index span:first-child{opacity:.55}
+.p-cat{color:var(--ink3);letter-spacing:.08em}
+.p-title{display:flex;align-items:center;gap:11px;margin:9px 0 0}
+.p-title .ico{flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;font-size:24px;line-height:1;
+  background:linear-gradient(150deg, rgba(212,168,67,.2) 0%, rgba(34,211,238,.1) 100%);border:1px solid rgba(212,168,67,.36);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 10px 22px -14px rgba(212,168,67,.6)}
+.p-title h2{margin:0;font-size:21px;font-weight:900;line-height:1.24;letter-spacing:-.035em;color:#F5F8FC}
+.p-lead{margin:10px 0 0;font-size:12.5px;line-height:1.62;color:var(--ink2);font-weight:500}
+.p-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.p-chip{display:inline-flex;align-items:center;padding:4px 8px;border-radius:7px;font-size:10.5px;font-weight:800;letter-spacing:-.01em;
+  border:1px solid rgba(34,211,238,.26);background:rgba(34,211,238,.08);color:#A9EEF7;white-space:nowrap}
+.p-chip.gold{border-color:rgba(212,168,67,.34);background:rgba(212,168,67,.11);color:#F0D48E}
+.p-chip.red{border-color:rgba(220,38,38,.34);background:rgba(220,38,38,.11);color:#F7B0B0}
+.p-meta{display:flex;flex-wrap:wrap;gap:0 6px;margin:10px 0 0;font-size:10.5px;font-weight:600;color:var(--ink3);line-height:1.5}
+.p-meta span+span::before{content:"·";margin-right:6px;color:rgba(148,163,184,.5)}
+.p-meta b{color:#D9DFE8;font-weight:800}
+
+/* ---------- copy buttons ---------- */
+.copy-btn{appearance:none;-webkit-appearance:none;width:100%;min-height:54px;margin-top:13px;padding:0 16px;border:0;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;font-family:inherit;font-size:15.5px;font-weight:900;letter-spacing:-.02em;line-height:1;
+  color:#1B1405;background:linear-gradient(135deg,#F7E3A6 0%,#D4A843 48%,#A97B1E 100%);
+  box-shadow:0 14px 28px -14px rgba(212,168,67,.72), inset 0 1px 0 rgba(255,255,255,.6);
+  transition:transform .12s ease, filter .15s ease, background .2s ease;position:relative;overflow:hidden}
+.copy-btn svg{flex:0 0 auto;width:18px;height:18px}
+.copy-btn:active{transform:translateY(1px) scale(.99)}
+.copy-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.copy-btn.copied{background:linear-gradient(135deg,#A8F4FF 0%,#22D3EE 55%,#0E93AA 100%);color:#03222A;
+  box-shadow:0 14px 28px -14px rgba(34,211,238,.72), inset 0 1px 0 rgba(255,255,255,.5)}
+.copy-btn.ghost{margin-top:12px;min-height:50px;font-size:14px;color:var(--gold-hi);background:rgba(16,22,30,.72);border:1px solid rgba(212,168,67,.46);box-shadow:none}
+.copy-btn.ghost.copied{background:rgba(34,211,238,.16);color:#BDF7FF;border-color:rgba(34,211,238,.62)}
+
+/* ---------- prompt ---------- */
+.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:18px}
+.prompt-tag{font-size:9.5px;font-weight:800;letter-spacing:.2em;color:var(--cyan)}
+.prompt-hint{font-size:10px;font-weight:600;color:var(--ink3)}
+.prompt{margin:8px 0 0;padding:16px 14px;border-radius:14px;border:1px solid rgba(148,163,184,.16);background:#070B10;color:#DFE8F3;
+  font-family:var(--font);font-size:13px;line-height:1.78;letter-spacing:-.004em;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-overflow-scrolling:touch;position:relative}
+.prompt.clamped{max-height:236px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(180deg,#000 0%,#000 68%,rgba(0,0,0,0) 100%)}
+.prompt:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.prompt::-webkit-scrollbar{width:5px}
+.prompt::-webkit-scrollbar-thumb{background:rgba(212,168,67,.4);border-radius:99px}
+.fold-btn{appearance:none;-webkit-appearance:none;width:100%;min-height:40px;margin-top:8px;border:1px dashed rgba(148,163,184,.28);border-radius:11px;background:transparent;
+  color:var(--ink2);font-family:inherit;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.fold-btn svg{width:14px;height:14px;transition:transform .18s ease}
+.fold-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.fold-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.p-foot-note{margin:13px 2px 0;font-size:11px;line-height:1.6;color:var(--ink3)}
+
+/* ---------- bottom bar & toast ---------- */
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:14px 14px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg, rgba(11,15,20,0) 0%, rgba(11,15,20,.92) 36%, #0B0F14 100%);pointer-events:none}
+.bottom-in{pointer-events:auto;max-width:calc(var(--maxw) - 28px);margin:0 auto;display:flex;align-items:center;gap:10px;padding:9px 9px 9px 14px;border-radius:18px;
+  border:1px solid rgba(212,168,67,.34);background:rgba(15,21,29,.96);box-shadow:0 -16px 38px -18px #000, inset 0 1px 0 rgba(255,255,255,.05)}
+.bottom-info{flex:1 1 auto;min-width:0}
+.bottom-lbl{display:block;font-size:9px;font-weight:800;letter-spacing:.16em;color:var(--ink3);line-height:1.4}
+.bottom-ttl{display:block;font-size:13px;font-weight:800;color:#EEF3F9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.02em}
+.bottom-copy{flex:0 0 auto;appearance:none;-webkit-appearance:none;min-height:46px;padding:0 16px;border:0;border-radius:12px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;
+  background:linear-gradient(135deg,#F7E3A6 0%,#D4A843 55%,#A97B1E 100%);color:#1B1405;font-family:inherit;font-size:14px;font-weight:900;letter-spacing:-.02em;
+  box-shadow:0 10px 22px -12px rgba(212,168,67,.72)}
+.bottom-copy svg{width:16px;height:16px}
+.bottom-copy:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.bottom-copy.copied{background:linear-gradient(135deg,#A8F4FF,#22D3EE 55%,#0E93AA);color:#03222A}
+.toast{position:fixed;left:50%;bottom:104px;z-index:60;transform:translate(-50%,14px);display:flex;align-items:center;gap:7px;
+  padding:12px 18px;border-radius:999px;border:1px solid rgba(34,211,238,.58);background:#101A22;color:#CDFAFF;
+  font-size:13.5px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;max-width:calc(100vw - 28px);
+  box-shadow:0 18px 42px -14px #000, 0 0 0 1px rgba(34,211,238,.12);opacity:0;pointer-events:none;transition:opacity .2s ease, transform .2s ease}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast.err{border-color:rgba(220,38,38,.62);color:#FFCACA}
+.toast svg{width:16px;height:16px;flex:0 0 auto}
+
+.foot{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:0 20px 10px;font-size:10.5px;line-height:1.6;color:var(--ink3)}
+
+@media (min-width:520px){
+  body{padding-top:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <p class="hero-top"><span>KOREAN HISTORY <b>·</b> PRECISION PROMPTS</span><span>VOL. 01</span></p>
+  <div class="hero-rule"></div>
+  <p class="eyebrow"><i></i>초등 고학년을 위한 초정밀 실사 프롬프트</p>
+  <h1>한국사 최강 생물 탐험대
+    <span class="l2">초정밀 실사 프롬프트 4종</span>
+  </h1>
+  <p class="deck">공룡 · 상어 · 바다 생태계 · 3종 올인원. 원하는 탐험대를 골라 <b>복사하기</b> 한 번으로 붙여 넣고 시작하세요.</p>
+  <div class="chips">
+    <span class="chip">🦖 꼬리 끝까지 실사 디테일</span>
+    <span class="chip cy">🎮 로블록스급 게임 사양</span>
+    <span class="chip">🧠 3단계 진지한 미션</span>
+    <span class="chip cy">🍖 특별 먹이 12종</span>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="프롬프트 선택">
+  <div class="tabs" role="tablist" aria-label="탐험대 프롬프트 4종">
+<button class="tab" type="button" role="tab" id="tab-dino" aria-controls="panel-dino" aria-selected="false" tabindex="-1" data-tab="dino"><span class="ic" aria-hidden="true">🦕</span><span class="tname">공룡</span><span class="n">130종</span></button>
+<button class="tab" type="button" role="tab" id="tab-shark" aria-controls="panel-shark" aria-selected="false" tabindex="-1" data-tab="shark"><span class="ic" aria-hidden="true">🦈</span><span class="tname">상어</span><span class="n">260종</span></button>
+<button class="tab" type="button" role="tab" id="tab-ocean" aria-controls="panel-ocean" aria-selected="false" tabindex="-1" data-tab="ocean"><span class="ic" aria-hidden="true">🌊</span><span class="tname">바다</span><span class="n">105종</span></button>
+<button class="tab" type="button" role="tab" id="tab-all" aria-controls="panel-all" aria-selected="false" tabindex="-1" data-tab="all"><span class="ic" aria-hidden="true">🔥</span><span class="tname">올인원</span><span class="n">495종</span></button>
+  </div>
+</nav>
+
+<main>
+<section class="panel" id="panel-dino" role="tabpanel" aria-labelledby="tab-dino" hidden>
+  <article class="card">
+    <div class="card-in">
+      <div class="p-head">
+        <p class="p-index">PROMPT 01 <span>·</span> <span class="p-cat">역사 공룡 탐험대</span></p>
+        <div class="p-title">
+          <span class="ico" aria-hidden="true">🦕</span>
+          <h2>역사 공룡 탐험대</h2>
+        </div>
+        <p class="p-lead">일반 공룡 100종 + 보스 공룡 30종 · 티라노사우루스·모사사우루스 필수 포함</p>
+        <div class="p-chips"><span class="p-chip gold">COMMON–BOSS 5등급</span><span class="p-chip ">4대 스탯 바</span><span class="p-chip ">3단계 미션</span><span class="p-chip red">특별 먹이 4종</span></div>
+        <p class="p-meta"><span>프롬프트 <b>2,178</b>자</span><span>원터치 복사</span><span>붙여넣기 전용</span></p>
+      </div>
+
+      <button class="copy-btn" type="button" data-copy="dino">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">복사하기</span>
+      </button>
+
+      <div class="prompt-head">
+        <span class="prompt-tag">PROMPT TEXT</span>
+        <span class="prompt-hint">아래 내용 그대로 복사됩니다</span>
+      </div>
+      <pre class="prompt clamped" id="prompt-dino" tabindex="0" aria-label="역사 공룡 탐험대 프롬프트 전문">[한국사 최강 생물 탐험대 · 🦕 역사 공룡 탐험대 — 초정밀 실사 프롬프트]
+
+아기자기한 유아풍·파스텔·동글동글 만화풍은 절대 금지해.
+초등 고학년이 봐도 심장이 뛰는 강하고 묵직한 다크·시네마틱 게임 스타일로 만들어 줘.
+배경은 딥 슬레이트·어두운 화산암 질감(#0F1419~#161D26), 포인트는 메탈릭 골드(#D4A843)·일렉트릭 시안(#22D3EE)·크림슨 레드(#DC2626)만 써서 강렬하게 뽑아 줘.
+
+■ 1. 초정밀 실사 디테일 (꼬리 끝까지 정교하게!)
+- 단순한 둥근 만화 그림 금지. 두개골 각도, 눈 위 뼈 융기, 개폐되는 턱과 톱니형 이빨, 목·허벅지 근육선, 발톱 곡률, 등줄기 돌기·깃털 흔적, 몸통에서 끝으로 갈수록 가늘어지며 휘어지는 꼬리의 관절·비늘 음영까지 입체 명암과 림 라이트로 그려 줘.
+- 육식(티라노사우루스 등)·초식(트리케라톱스·브라키오사우루스 등)·해양(모사사우루스 등)·익룡마다 실루엣과 피부 질감이 확연히 달라야 해.
+- 숨쉬기·꼬리 흔들기·걷기/수영이 살아 있게 움직이고, 탭하면 포효·돌진 반응과 먹이 먹기 애니메이션이 나와.
+
+■ 2. 수집 도감 — 총 130종
+- 일반 공룡 100종: 1단계 탐험 미션 정답 시 미보유 우선으로 1종 획득.
+- 보스 공룡 30종: 3단계 최종 보스 레이드 격파 시 1종 획득. 티라노사우루스·모사사우루스는 반드시 포함.
+- 모든 개체에 도감 번호, 이름, 출현 시대, 짧은 생태 특징, 4대 스탯 바, 희귀도 등급을 붙여 줘.
+- 도감 탭: 전체 / 일반 / 보스 / 보유 / 미보유 필터 + 검색 + 진행률(보유 n / 130).
+
+■ 3. 로블록스급 게임 사양
+- 희귀도 등급 5단계: COMMON · RARE · EPIC · LEGENDARY · BOSS. 등급마다 카드 테두리(메탈 그라데이션)와 발광 오라를 다르게 — COMMON 실버그레이, RARE 일렉트릭 시안, EPIC 딥 바이올렛, LEGENDARY 메탈릭 골드, BOSS 크림슨 레드.
+- 생물마다 4대 스탯 바: 공격력 · 스피드 · 방어력 · 희귀도를 묵직한 게임 UI로 표시.
+- 서식지 배경 패럴랙스: 화산 지대·고대 정글·깊은 바다 레이어가 시차를 두고 움직이고, 생물 아래에 입체 그림자를 깔아 줘.
+- 탭·먹이·포획 순간 타격 이펙트, 콤보 카운터, 포효 연출, 파티클(불꽃·재·물보라)이 터지고 화면이 살짝 흔들려.
+- 일일 연속 정답 콤보 카운터: 오늘 연속 정답 수와 최고 기록을 표시하고 날짜가 바뀌면 리셋.
+- 보스전 HP 게이지: 보스 레이드에서 보스 HP 바가 한 문제마다 1/3씩 줄어드는 연출.
+
+■ 4. 3단계 진지한 문제 시스템 (단순 O/X·장난 퀴즈 금지!)
+- 1단계 · 탐험 미션 (쉬움): 인물·사건·유물의 핵심 단서 맞히기 → 일반 공룡 1종 + 기본 먹이 해금.
+- 2단계 · 추론 미션 (보통): 역사적 원인→결과 연결, 두 사건·유물 비교 분석 → 상위 등급 일반 공룡 1종 + 고급 먹이 해금.
+- 3단계 · 최종 보스 레이드 (어려움): 연쇄 3문제 콤보 — ① 사료 읽기 ② 사건 순서 배열 ③ 결정적 인물·선택 추론. 3연속 정답이면 보스 격파 → 보스 공룡 1종 + 전설급 특수 먹이 해금. 오답이면 짧은 해설을 보여 주고 바로 재도전.
+- 상단 난이도 스위치 [미취학·저학년] / [초등 고학년]으로 같은 미션의 문제 낱말·보기 수준을 바꿔 줘. 모든 문제는 사실로 검증된 한국사 내용만 쓰고, 정답 해설을 반드시 보여 주고, 보기 순서는 매번 섞어.
+
+■ 5. 특별한 먹이 시스템 (종·등급 전용 효과)
+- 화산 열매 (기본 · 모든 공룡): 포만감 소량 회복.
+- 고대 양치 번들 (초식 · 체력): 체력 크게 회복 + 하트 파티클.
+- 황금 호박 코어 (성장): 도감 경험치 2배 · 레벨업 가속.
+- 용암 스테이크 (보스 전용): 크림슨 오라 + 포효 + 공격력 버프.
+- 먹이 버튼을 누르거나 수조를 터치하면 먹이가 낙하하고, 해당 종이 달려와 먹는 애니메이션과 냠냠 팝업이 나와.
+
+■ 6. 화면 구성 &amp; 저장
+- 상단 탭 3개: 수조(탐험) · 퀴즈(미션) · 도감. 화면 제목은 &#x27;🦕 역사 공룡 탐험대&#x27;.
+- 진행 상황은 브라우저 localStorage에 저장하고, 다시 열어도 보유 공룡·도감·연속 콤보가 그대로 남아야 해.
+- 외부 URL·CDN·외부 폰트·이미지 요청 없이 단일 HTML 파일 하나로 오프라인에서도 완전하게 동작하게 만들어 줘.</pre>
+      <button class="fold-btn" type="button" data-fold="dino" aria-expanded="false" aria-controls="prompt-dino"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>프롬프트 전체 펼치기</span></button>
+
+      <button class="copy-btn ghost" type="button" data-copy="dino">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">프롬프트 전체 복사하기</span>
+      </button>
+      <p class="p-foot-note">복사한 프롬프트를 원하는 AI 도구에 그대로 붙여 넣으면 됩니다. 로그인·설치 없이 바로 사용하세요.</p>
+    </div>
+  </article>
+</section>
+<section class="panel" id="panel-shark" role="tabpanel" aria-labelledby="tab-shark" hidden>
+  <article class="card">
+    <div class="card-in">
+      <div class="p-head">
+        <p class="p-index">PROMPT 02 <span>·</span> <span class="p-cat">역사 상어 탐험대</span></p>
+        <div class="p-title">
+          <span class="ico" aria-hidden="true">🦈</span>
+          <h2>역사 상어 탐험대</h2>
+        </div>
+        <p class="p-lead">일반 상어 200종 + 킹 상어 50종 + 이벤트 상어 10종 · 중복 이름 0건</p>
+        <div class="p-chips"><span class="p-chip gold">진짜 포식자 얼굴</span><span class="p-chip ">유영 속도 변화</span><span class="p-chip ">3단계 미션</span><span class="p-chip red">특별 먹이 4종</span></div>
+        <p class="p-meta"><span>프롬프트 <b>2,285</b>자</span><span>원터치 복사</span><span>붙여넣기 전용</span></p>
+      </div>
+
+      <button class="copy-btn" type="button" data-copy="shark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">복사하기</span>
+      </button>
+
+      <div class="prompt-head">
+        <span class="prompt-tag">PROMPT TEXT</span>
+        <span class="prompt-hint">아래 내용 그대로 복사됩니다</span>
+      </div>
+      <pre class="prompt clamped" id="prompt-shark" tabindex="0" aria-label="역사 상어 탐험대 프롬프트 전문">[한국사 최강 생물 탐험대 · 🦈 역사 상어 탐험대 — 초정밀 실사 프롬프트]
+
+아기자기한 유아풍·파스텔·동글동글 만화풍은 절대 금지해.
+초등 고학년이 봐도 심장이 뛰는 강하고 묵직한 다크·시네마틱 게임 스타일로 만들어 줘.
+배경은 딥 슬레이트·심해 네이비·어두운 화산암 질감(#0F1419~#161D26), 포인트는 메탈릭 골드(#D4A843)·일렉트릭 시안(#22D3EE)·크림슨 레드(#DC2626)만 써서 강렬하게 뽑아 줘.
+
+■ 1. 초정밀 실사 디테일 (진짜 포식자 얼굴!)
+- 뾰족한 주둥이, 검은 눈과 순막, 아가미 5쌍, 날카로운 삼각 이빨의 배열을 실사처럼 정교하게 그려 줘.
+- 등은 짙고 배는 밝은 카운터셰이딩, 비대칭 초승달 꼬리지느러미의 힘찬 추진 움직임, 비늘·흉터·근육의 입체 명암과 림 라이트까지 살려 줘.
+- 종류마다 날씬형·거대형·망치머리·톱코·장수지느러미·가오리형 실루엣이 뚜렷하게 달라야 해.
+- 유영 속도 변화: 평소에는 느린 순항, 먹이 추격·돌진 때는 꼬리를 크게 저으며 빠르게 가속. 탭하면 돌진·물기 반응이 나와.
+
+■ 2. 수집 도감 — 총 260종 (중복 이름 0건)
+- 일반 상어 200종: 1단계 탐험 미션 정답 시 미보유 우선으로 1종 획득.
+- 킹 상어 50종: 2단계 추론 미션 정답 시 1종 획득. 왕관·킹 오라·더 큰 체급.
+- 이벤트 상어 10종: 3단계 최종 보스 레이드 격파 시 1종 획득. 전설급 별빛·파티클 이펙트.
+- 모든 개체에 도감 번호, 실측 체급/몸길이 느낌의 스탯, 서식지(표층·산호초·심해·극지·원양), 희귀도 등급, 짧은 생태 특징, 4대 스탯 바를 붙여 줘.
+- 도감 탭: 전체 / 일반 / 킹 / 이벤트 / 보유 / 미보유 필터 + 검색 + 진행률(보유 n / 260).
+
+■ 3. 로블록스급 게임 사양
+- 희귀도 등급 5단계: COMMON · RARE · EPIC · LEGENDARY · BOSS. 등급마다 카드 테두리(메탈 그라데이션)와 발광 오라를 다르게 — COMMON 실버그레이, RARE 일렉트릭 시안, EPIC 딥 바이올렛, LEGENDARY 메탈릭 골드, BOSS 크림슨 레드.
+- 생물마다 4대 스탯 바: 공격력 · 스피드 · 방어력 · 희귀도를 묵직한 게임 UI로 표시.
+- 서식지 배경 패럴랙스: 햇살이 드는 표층·산호초·심해 해구 레이어가 시차를 두고 움직이고, 상어 아래에 입체 그림자를 깔아 줘.
+- 탭·먹이·포획 순간 타격 이펙트, 콤보 카운터, 포효(물보라) 연출, 파티클(기포·물보라·스파크)이 터지고 화면이 살짝 흔들려.
+- 일일 연속 정답 콤보 카운터: 오늘 연속 정답 수와 최고 기록을 표시하고 날짜가 바뀌면 리셋.
+- 보스전 HP 게이지: 최종 보스 레이드에서 거대 심해 포식자의 HP 바가 한 문제마다 1/3씩 줄어드는 연출.
+
+■ 4. 3단계 진지한 문제 시스템 (단순 O/X·장난 퀴즈 금지!)
+- 1단계 · 탐험 미션 (쉬움): 인물·사건·유물의 핵심 단서 맞히기 → 일반 상어 1종 + 기본 먹이 해금.
+- 2단계 · 추론 미션 (보통): 역사적 원인→결과 연결, 두 사건·유물 비교 분석 → 킹 상어 1종 + 고급 먹이 해금.
+- 3단계 · 최종 보스 레이드 (어려움): 연쇄 3문제 콤보 — ① 사료 읽기 ② 사건 순서 배열 ③ 결정적 인물·선택 추론. 3연속 정답이면 보스 격파 → 이벤트 상어 1종 + 전설급 특수 먹이 해금. 오답이면 짧은 해설을 보여 주고 바로 재도전.
+- 상단 난이도 스위치 [미취학·저학년] / [초등 고학년]으로 같은 미션의 문제 낱말·보기 수준을 바꿔 줘. 모든 문제는 사실로 검증된 한국사 내용만 쓰고, 정답 해설을 반드시 보여 주고, 보기 순서는 매번 섞어.
+
+■ 5. 특별한 먹이 시스템 (종·등급 전용 효과)
+- 정어리 떼 (기본 · 일반 상어): 포만감 소량 회복.
+- 대왕 오징어 촉수 (스피드): 유영 스피드 상승 버프 + 시안 물보라.
+- 심해 참치 덩어리 (킹 전용): 킹 상어 체력 회복 + 골드 오라 강화.
+- 핏빛 에이펙스 코어 (이벤트 전용): 이벤트 상어 돌진 강화 + 전기·크림슨 오라.
+- 먹이 버튼을 누르거나 수조를 터치하면 먹이가 낙하하고, 상어가 방향을 틀어 달려와 먹는 애니메이션과 냠냠 팝업이 나와.
+
+■ 6. 화면 구성 &amp; 저장
+- 상단 탭 3개: 수조(탐험) · 퀴즈(미션) · 도감. 화면 제목은 &#x27;🦈 역사 상어 탐험대&#x27;.
+- 진행 상황은 브라우저 localStorage에 저장하고, 다시 열어도 보유 상어·도감·연속 콤보가 그대로 남아야 해.
+- 외부 URL·CDN·외부 폰트·이미지 요청 없이 단일 HTML 파일 하나로 오프라인에서도 완전하게 동작하게 만들어 줘.</pre>
+      <button class="fold-btn" type="button" data-fold="shark" aria-expanded="false" aria-controls="prompt-shark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>프롬프트 전체 펼치기</span></button>
+
+      <button class="copy-btn ghost" type="button" data-copy="shark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">프롬프트 전체 복사하기</span>
+      </button>
+      <p class="p-foot-note">복사한 프롬프트를 원하는 AI 도구에 그대로 붙여 넣으면 됩니다. 로그인·설치 없이 바로 사용하세요.</p>
+    </div>
+  </article>
+</section>
+<section class="panel" id="panel-ocean" role="tabpanel" aria-labelledby="tab-ocean" hidden>
+  <article class="card">
+    <div class="card-in">
+      <div class="p-head">
+        <p class="p-index">PROMPT 03 <span>·</span> <span class="p-cat">역사 바다 생태계 탐험대</span></p>
+        <div class="p-title">
+          <span class="ico" aria-hidden="true">🌊</span>
+          <h2>역사 바다 생태계 탐험대</h2>
+        </div>
+        <p class="p-lead">작은 물고기 40종(플랑크톤) + 중간 물고기 35종(오징어) + 큰 포식자 30종(물고기 사냥)</p>
+        <div class="p-chips"><span class="p-chip gold">실제 먹이사슬 수조</span><span class="p-chip ">은빛 비늘·유영 궤적</span><span class="p-chip ">3단계 미션</span><span class="p-chip red">특별 먹이 4종</span></div>
+        <p class="p-meta"><span>프롬프트 <b>2,546</b>자</span><span>원터치 복사</span><span>붙여넣기 전용</span></p>
+      </div>
+
+      <button class="copy-btn" type="button" data-copy="ocean">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">복사하기</span>
+      </button>
+
+      <div class="prompt-head">
+        <span class="prompt-tag">PROMPT TEXT</span>
+        <span class="prompt-hint">아래 내용 그대로 복사됩니다</span>
+      </div>
+      <pre class="prompt clamped" id="prompt-ocean" tabindex="0" aria-label="역사 바다 생태계 탐험대 프롬프트 전문">[한국사 최강 생물 탐험대 · 🌊 역사 바다 생태계 탐험대 — 초정밀 실사 프롬프트]
+
+아기자기한 유아풍·파스텔·동글동글 만화풍은 절대 금지해.
+초등 고학년이 봐도 심장이 뛰는 강하고 묵직한 다크·시네마틱 게임 스타일로 만들어 줘.
+배경은 딥 슬레이트·심해 네이비·어두운 화산암 질감(#0F1419~#161D26), 포인트는 메탈릭 골드(#D4A843)·일렉트릭 시안(#22D3EE)·크림슨 레드(#DC2626)만 써서 강렬하게 뽑아 줘.
+
+■ 1. 초정밀 실사 디테일
+- 은빛 비늘이 빛을 반사하는 질감, 등지느러미·가슴지느러미의 뼈대, 유선형 몸체의 입체 명암과 림 라이트를 섬세하게 그려 줘.
+- 꼬리가 좌우로 물결치며 앞으로 치고 나가는 유영 궤적과, 먹이를 발견했을 때 방향을 꺾어 추격하는 반응을 살려 줘.
+- 상어·범고래 같은 큰 포식자는 상어의 아가미 5쌍·삼각 이빨·카운터셰이딩, 범고래의 흰 눈패치·등지느러미까지 실제 모습 그대로. 동글동글 만화 웃는 얼굴 금지.
+- 작은 물고기 떼는 개체마다 미세하게 다른 속도로 무리지어 헤엄치고, 탭하면 돌진·회피 반응이 나와.
+
+■ 2. 수집 도감 — 총 105종 (실제 먹이사슬 3단계)
+- 작은 물고기 40종: 1단계 탐험 미션 정답 → 1종 획득. 먹이: 발광 플랑크톤.
+- 중간 물고기 35종: 2단계 추론 미션 정답 → 1종 획득. 먹이: 심해 오징어.
+- 큰 포식자 30종(상어·범고래 등): 3단계 최종 보스 레이드 격파 → 1종 획득. 먹이: 물고기 사냥.
+- 모든 개체에 도감 번호, 크기 등급, 서식 수심, 희귀도 등급, 짧은 생태 특징, 4대 스탯 바를 붙여 줘.
+- 도감 탭: 전체 / 작은 물고기 / 중간 물고기 / 큰 포식자 / 보유 / 미보유 필터 + 검색 + 진행률(보유 n / 105).
+
+■ 3. 실제 먹이사슬이 움직이는 수조
+- 수조 안에서 세 단계가 동시에 살아 움직여: 작은 물고기 떼는 발광 플랑크톤을 먹고 → 중간 물고기는 심해 오징어를 먹고 → 큰 포식자는 물고기를 사냥해.
+- 먹이가 맞지 않으면 해당 생물은 반응하지 않고 말풍선으로 &#x27;난 OO이 좋아!&#x27;라고 알려 줘.
+- 먹이 버튼 3종(발광 플랑크톤 · 심해 오징어 · 물고기)을 누르거나 수조를 터치하면 먹이가 낙하하고, 알맞은 생물들이 달려와 먹는 애니메이션과 냠냠 팝업이 나와.
+
+■ 4. 로블록스급 게임 사양
+- 희귀도 등급 5단계: COMMON · RARE · EPIC · LEGENDARY · BOSS. 등급마다 카드 테두리(메탈 그라데이션)와 발광 오라를 다르게 — COMMON 실버그레이, RARE 일렉트릭 시안, EPIC 딥 바이올렛, LEGENDARY 메탈릭 골드, BOSS 크림슨 레드.
+- 생물마다 4대 스탯 바: 공격력 · 스피드 · 방어력 · 희귀도를 묵직한 게임 UI로 표시.
+- 서식지 배경 패럴랙스: 햇살 줄기·산호초·심해 해구·해초 바닥 레이어가 시차를 두고 움직이고, 생물 아래에 입체 그림자를 깔아 줘.
+- 탭·먹이·포획 순간 타격 이펙트, 콤보 카운터, 포효 연출, 파티클(기포·비늘 반짝임·물보라)이 터지고 화면이 살짝 흔들려.
+- 일일 연속 정답 콤보 카운터: 오늘 연속 정답 수와 최고 기록을 표시하고 날짜가 바뀌면 리셋.
+- 보스전 HP 게이지: 최종 보스 레이드에서 거대 포식자의 HP 바가 한 문제마다 1/3씩 줄어드는 연출.
+
+■ 5. 3단계 진지한 문제 시스템 (단순 O/X·장난 퀴즈 금지!)
+- 1단계 · 탐험 미션 (쉬움): 인물·사건·유물의 핵심 단서 맞히기 → 작은 물고기 1종 + 발광 플랑크톤 해금.
+- 2단계 · 추론 미션 (보통): 역사적 원인→결과 연결, 두 사건·유물 비교 분석 → 중간 물고기 1종 + 심해 오징어 해금.
+- 3단계 · 최종 보스 레이드 (어려움): 연쇄 3문제 콤보 — ① 사료 읽기 ② 사건 순서 배열 ③ 결정적 인물·선택 추론. 3연속 정답이면 보스 격파 → 큰 포식자 1종 + 전설급 특수 먹이 해금. 오답이면 짧은 해설을 보여 주고 바로 재도전.
+- 상단 난이도 스위치 [미취학·저학년] / [초등 고학년]으로 같은 미션의 문제 낱말·보기 수준을 바꿔 줘. 모든 문제는 사실로 검증된 한국사 내용만 쓰고, 정답 해설을 반드시 보여 주고, 보기 순서는 매번 섞어.
+
+■ 6. 특별한 먹이 시스템 (종·등급 전용 효과)
+- 발광 플랑크톤 (작은 물고기): 포만감 소량 회복 + 은빛 반짝임.
+- 심해 오징어 (중간 물고기): 체력 회복 + 시안 물보라.
+- 황금 날치 떼 (연쇄 추격 버프): 추격 속도 상승 + 골드 궤적.
+- 에이펙스 피딩 큐브 (큰 포식자 전용): 연속 사냥 모드 + 폭발적 성장(경험치 대폭 상승) + 크림슨 오라.
+- 먹이를 먹으면 포만감·경험치·레벨·스탯이 오르고 하트·냠냠 팝업이 터져.
+
+■ 7. 화면 구성 &amp; 저장
+- 상단 탭 3개: 수조(탐험) · 퀴즈(미션) · 도감. 화면 제목은 &#x27;🌊 역사 바다 생태계 탐험대&#x27;.
+- 진행 상황은 브라우저 localStorage에 저장하고, 다시 열어도 보유 생물·도감·수조 구성이 그대로 남아야 해.
+- 외부 URL·CDN·외부 폰트·이미지 요청 없이 단일 HTML 파일 하나로 오프라인에서도 완전하게 동작하게 만들어 줘.</pre>
+      <button class="fold-btn" type="button" data-fold="ocean" aria-expanded="false" aria-controls="prompt-ocean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>프롬프트 전체 펼치기</span></button>
+
+      <button class="copy-btn ghost" type="button" data-copy="ocean">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">프롬프트 전체 복사하기</span>
+      </button>
+      <p class="p-foot-note">복사한 프롬프트를 원하는 AI 도구에 그대로 붙여 넣으면 됩니다. 로그인·설치 없이 바로 사용하세요.</p>
+    </div>
+  </article>
+</section>
+<section class="panel" id="panel-all" role="tabpanel" aria-labelledby="tab-all" hidden>
+  <article class="card">
+    <div class="card-in">
+      <div class="p-head">
+        <p class="p-index">PROMPT 04 <span>·</span> <span class="p-cat">3종 올인원 통합 프롬프트</span></p>
+        <div class="p-title">
+          <span class="ico" aria-hidden="true">🔥</span>
+          <h2>3종 올인원 통합 프롬프트</h2>
+        </div>
+        <p class="p-lead">공룡 · 상어 · 바다 생태계를 하나의 &#x27;한국사 최강 생물 탐험대&#x27; 탭형 앱으로 합친 마스터 프롬프트</p>
+        <div class="p-chips"><span class="p-chip gold">3개 모드 탭</span><span class="p-chip ">통합 495종</span><span class="p-chip ">저장·도감 분리</span><span class="p-chip red">공통 연속 콤보</span></div>
+        <p class="p-meta"><span>프롬프트 <b>3,031</b>자</span><span>원터치 복사</span><span>붙여넣기 전용</span></p>
+      </div>
+
+      <button class="copy-btn" type="button" data-copy="all">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">복사하기</span>
+      </button>
+
+      <div class="prompt-head">
+        <span class="prompt-tag">PROMPT TEXT</span>
+        <span class="prompt-hint">아래 내용 그대로 복사됩니다</span>
+      </div>
+      <pre class="prompt clamped" id="prompt-all" tabindex="0" aria-label="3종 올인원 통합 프롬프트 프롬프트 전문">[한국사 최강 생물 탐험대 · 🔥 3종 올인원 통합 초정밀 실사 마스터 프롬프트]
+
+아기자기한 유아풍·파스텔·동글동글 만화풍은 절대 금지해.
+초등 고학년이 봐도 심장이 뛰는 강하고 묵직한 다크·시네마틱 게임 스타일로 만들어 줘.
+배경은 딥 슬레이트·어두운 화산암·심해 네이비 질감(#0F1419~#161D26), 포인트는 메탈릭 골드(#D4A843)·일렉트릭 시안(#22D3EE)·크림슨 레드(#DC2626)만 써서 강렬하게 뽑아 줘.
+
+■ 0. 앱 구조
+- 앱 이름은 &#x27;한국사 최강 생물 탐험대&#x27;. 단일 HTML 파일 하나로 만들어 줘.
+- 첫 화면은 탐험대 선택 허브: 세 장의 카드(🦕 역사 공룡 탐험대 · 🦈 역사 상어 탐험대 · 🌊 역사 바다 생태계 탐험대)가 등급 오라와 함께 빛나고, 각 카드에 진행률(보유 n / 전체)을 표시해.
+- 상단 모드 탭으로 세 탐험대를 오가고, 각 탐험대 안에는 수조(탐험) · 퀴즈(미션) · 도감 탭이 있어.
+- 도감·진행률·저장(localStorage)은 탐험대별로 완전히 분리해. 상단 헤더에는 세 탐험대 공통의 일일 연속 정답 콤보 카운터를 둬.
+- 총 수집 개체 495종: 공룡 130종 + 상어 260종 + 바다 생태계 105종.
+
+■ 1. 초정밀 실사 디테일 (꼬리 끝까지 정교하게!)
+- 공룡: 단순한 둥근 만화 그림 금지. 두개골 각도, 눈 위 뼈 융기, 개폐되는 턱과 톱니형 이빨, 목·허벅지 근육선, 발톱 곡률, 등줄기 돌기·깃털 흔적, 몸통에서 끝으로 갈수록 가늘어지며 휘어지는 꼬리의 관절·비늘 음영까지 입체 명암으로 그려 줘. 육식·초식·해양·익룡 실루엣을 확실히 구분해.
+- 상어: 진짜 포식자 얼굴! 뾰족한 주둥이, 검은 눈과 순막, 아가미 5쌍, 날카로운 삼각 이빨 배열, 등과 배의 색이 갈리는 카운터셰이딩, 비대칭 초승달 꼬리지느러미의 힘찬 추진 움직임까지 실사처럼 표현해 줘.
+- 바다 생태계: 은빛 비늘 반사, 등지느러미·가슴지느러미 뼈대, 유선형 몸체, 꼬리가 좌우로 물결치며 앞으로 치고 나가는 유영 궤적과 먹이 추격 반응을 살려 줘. 범고래는 흰 눈패치까지.
+
+■ 2. 3개 탐험대 수집 도감
+- 🦕 역사 공룡 탐험대 (130종): 일반 공룡 100종 + 보스 공룡 30종(티라노사우루스·모사사우루스 필수 포함).
+- 🦈 역사 상어 탐험대 (260종): 일반 상어 200종 + 킹 상어 50종 + 이벤트 상어 10종. 모든 상어는 중복 이름 0건.
+- 🌊 역사 바다 생태계 탐험대 (105종): 작은 물고기 40종(플랑크톤) + 중간 물고기 35종(오징어) + 큰 포식자 30종(상어·범고래 등, 물고기 사냥).
+- 모든 개체에 도감 번호, 출현 시대·서식지, 짧은 생태·전투 특징, 4대 스탯 바, 희귀도 등급을 붙이고, 도감 탭에 전체/등급/보유/미보유 필터 + 검색 + 진행률을 넣어 줘.
+
+■ 3. 로블록스급 게임 사양
+- 희귀도 등급 5단계: COMMON · RARE · EPIC · LEGENDARY · BOSS. 등급마다 카드 테두리(메탈 그라데이션)와 발광 오라 — COMMON 실버그레이, RARE 일렉트릭 시안, EPIC 딥 바이올렛, LEGENDARY 메탈릭 골드, BOSS 크림슨 레드.
+- 생물마다 4대 스탯 바: 공격력 · 스피드 · 방어력 · 희귀도를 묵직한 게임 UI로 표시.
+- 서식지 배경 패럴랙스: 화산 지대·고대 정글·표층 산호초·심해 해구 레이어가 시차를 두고 움직이고, 생물 아래에 입체 그림자를 깔아 줘.
+- 탭·먹이·포획 순간 타격 이펙트, 콤보 카운터, 포효 연출, 파티클(불꽃·재·기포·물보라)이 터지고 화면이 살짝 흔들려.
+- 일일 연속 정답 콤보 카운터: 오늘 연속 정답 수와 최고 기록을 표시하고 날짜가 바뀌면 리셋.
+- 보스전 HP 게이지: 세 탐험대 모두 최종 보스 레이드에서 보스 HP 바가 한 문제마다 1/3씩 줄어드는 연출을 넣어 줘.
+
+■ 4. 3단계 진지한 문제 시스템 (단순 O/X·장난 퀴즈 금지!)
+- 1단계 · 탐험 미션 (쉬움): 인물·사건·유물의 핵심 단서 맞히기 → 일반 종 + 기본 먹이 해금.
+- 2단계 · 추론 미션 (보통): 역사적 원인→결과 연결, 두 사건·유물 비교 분석 → 킹·중간 종 + 고급 먹이 해금.
+- 3단계 · 최종 보스 레이드 (어려움): 연쇄 3문제 콤보 — ① 사료 읽기 ② 사건 순서 배열 ③ 결정적 인물·선택 추론. 3연속 정답이면 보스 격파 → 보스·이벤트 종 + 전설급 특수 먹이 해금. 오답이면 짧은 해설을 보여 주고 바로 재도전.
+- 각 탐험대 보상 매칭: 공룡 1→일반 공룡 / 2→상위 일반 공룡 / 3→보스 공룡 · 상어 1→일반 상어 / 2→킹 상어 / 3→이벤트 상어 · 바다 1→작은 물고기 / 2→중간 물고기 / 3→큰 포식자.
+- 상단 난이도 스위치 [미취학·저학년] / [초등 고학년]으로 같은 미션의 문제 낱말·보기 수준을 바꿔 줘. 모든 문제는 사실로 검증된 한국사 내용만 쓰고, 정답 해설을 반드시 보여 주고, 보기 순서는 매번 섞어.
+- 먹이사슬 수조에서는 알맞은 먹이에만 생물이 반응하고, 맞지 않으면 &#x27;난 OO이 좋아!&#x27; 말풍선을 띄워 줘.
+
+■ 5. 특별한 먹이 시스템 (종·등급 전용 효과 — 세 탐험대 전부!)
+- 공룡: 화산 열매(기본) · 고대 양치 번들(체력 회복) · 황금 호박 코어(성장·도감 경험치 2배) · 용암 스테이크(보스 전용 포효·크림슨 오라).
+- 상어: 정어리 떼(기본) · 대왕 오징어 촉수(유영 스피드 상승) · 심해 참치 덩어리(킹 전용) · 핏빛 에이펙스 코어(이벤트 상어 돌진·전기 오라).
+- 바다 생태계: 발광 플랑크톤(작은 물고기) · 심해 오징어(중간 물고기) · 황금 날치 떼(연쇄 추격 버프) · 에이펙스 피딩 큐브(큰 포식자 연속 사냥·폭발적 성장).
+- 먹이 버튼 또는 수조 터치로 먹이가 낙하하고, 해당 생물이 달려와 먹는 애니메이션·냠냠 팝업·포만감·경험치 상승이 나와.
+
+■ 6. 기술 조건
+- 외부 URL·CDN·외부 폰트·이미지 요청 없이 단일 HTML 파일 하나로 오프라인에서도 완전하게 동작하게 만들어 줘.
+- 저장은 localStorage로 탐험대별 분리. 다시 열어도 보유 생물·도감·연속 콤보가 그대로 남아야 해.</pre>
+      <button class="fold-btn" type="button" data-fold="all" aria-expanded="false" aria-controls="prompt-all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span>프롬프트 전체 펼치기</span></button>
+
+      <button class="copy-btn ghost" type="button" data-copy="all">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">프롬프트 전체 복사하기</span>
+      </button>
+      <p class="p-foot-note">복사한 프롬프트를 원하는 AI 도구에 그대로 붙여 넣으면 됩니다. 로그인·설치 없이 바로 사용하세요.</p>
+    </div>
+  </article>
+</section>
+</main>
+
+<p class="foot">로그인 없이 바로 열리고, 복사한 프롬프트를 원하는 AI 도구에 그대로 붙여 넣으면 됩니다. · 초정밀 실사 프롬프트 모음</p>
+
+<div class="bottombar">
+  <div class="bottom-in">
+    <div class="bottom-info">
+      <span class="bottom-lbl">NOW COPYING</span>
+      <span class="bottom-ttl" id="bottomTitle">🦕 역사 공룡 탐험대</span>
+    </div>
+    <button class="bottom-copy" type="button" id="bottomCopy" data-copy-active="1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="cb-label">복사하기</span>
+    </button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="toastText">복사됐어요!</span>
+</div>
+
+<script>
+(function(){
+  var ORDER = ["dino","shark","ocean","all"];
+  var NAMES = {dino:"🦕 역사 공룡 탐험대", shark:"🦈 역사 상어 탐험대", ocean:"🌊 역사 바다 생태계 탐험대", all:"🔥 3종 올인원 통합 프롬프트"};
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+  var bottomTitle = document.getElementById("bottomTitle");
+  var current = "dino";
+  var toastTimer = null;
+
+  function $(id){ return document.getElementById(id); }
+  function tabOf(key){ return document.querySelector('[role="tab"][data-tab="' + key + '"]'); }
+
+  function activate(key, writeHash){
+    if (ORDER.indexOf(key) === -1) key = "dino";
+    current = key;
+    tabs.forEach(function(t){
+      var on = t.getAttribute("data-tab") === key;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function(p){
+      p.hidden = (p.id !== "panel-" + key);
+    });
+    if (bottomTitle) bottomTitle.textContent = NAMES[key] || "";
+    if (writeHash) {
+      try { history.replaceState(null, "", "#" + key); } catch (e) {}
+    }
+    var t = tabOf(key);
+    if (t && t.scrollIntoView) {
+      try { t.scrollIntoView({block:"nearest", inline:"nearest"}); } catch (e) {}
+    }
+  }
+
+  tabs.forEach(function(t, i){
+    t.addEventListener("click", function(){ activate(t.getAttribute("data-tab"), true); });
+    t.addEventListener("keydown", function(ev){
+      var idx = ORDER.indexOf(t.getAttribute("data-tab"));
+      var next = -1;
+      if (ev.key === "ArrowRight") next = (idx + 1) % ORDER.length;
+      else if (ev.key === "ArrowLeft") next = (idx - 1 + ORDER.length) % ORDER.length;
+      else if (ev.key === "Home") next = 0;
+      else if (ev.key === "End") next = ORDER.length - 1;
+      if (next >= 0) {
+        ev.preventDefault();
+        activate(ORDER[next], true);
+        var nt = tabOf(ORDER[next]);
+        if (nt) nt.focus();
+      }
+    });
+  });
+
+  /* ----- fold / expand prompt preview ----- */
+  Array.prototype.slice.call(document.querySelectorAll("[data-fold]")).forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var key = btn.getAttribute("data-fold");
+      var pre = $("prompt-" + key);
+      if (!pre) return;
+      var open = btn.getAttribute("aria-expanded") === "true";
+      if (open) {
+        pre.classList.add("clamped");
+        btn.setAttribute("aria-expanded", "false");
+        btn.querySelector("span").textContent = "프롬프트 전체 펼치기";
+      } else {
+        pre.classList.remove("clamped");
+        btn.setAttribute("aria-expanded", "true");
+        btn.querySelector("span").textContent = "프롬프트 접기";
+      }
+    });
+  });
+
+  /* ----- clipboard ----- */
+  function promptText(key){
+    var pre = $("prompt-" + key);
+    return pre ? pre.textContent.replace(/^\s+|\s+$/g, "") : "";
+  }
+
+  function legacyCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.setAttribute("aria-hidden", "true");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+    } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){
+        return legacyCopy(text);
+      });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  function showToast(msg, isErr){
+    var t = $("toast");
+    var tx = $("toastText");
+    if (!t) return;
+    if (tx) tx.textContent = msg;
+    t.classList.toggle("err", !!isErr);
+    t.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2000);
+  }
+
+  function selectPrompt(key){
+    var pre = $("prompt-" + key);
+    if (!pre) return;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(pre);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+
+  function flashButton(btn){
+    if (!btn) return;
+    var label = btn.querySelector(".cb-label");
+    if (!label) return;
+    var old = label.textContent;
+    if (btn._flashTimer) clearTimeout(btn._flashTimer);
+    btn.classList.add("copied");
+    label.textContent = "복사됐어요!";
+    btn._flashTimer = setTimeout(function(){
+      btn.classList.remove("copied");
+      label.textContent = old === "복사됐어요!" ? "복사하기" : old;
+    }, 1800);
+  }
+
+  function doCopy(key, btn){
+    var text = promptText(key);
+    if (!text) { showToast("복사할 프롬프트가 없어요", true); return; }
+    copyText(text).then(function(ok){
+      if (ok) {
+        showToast("복사됐어요!", false);
+        flashButton(btn);
+      } else {
+        selectPrompt(key);
+        showToast("복사가 안 됐어요 — 길게 눌러 복사해 주세요", true);
+      }
+    });
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll("[data-copy]")).forEach(function(btn){
+    btn.addEventListener("click", function(){
+      doCopy(btn.getAttribute("data-copy"), btn);
+    });
+  });
+  var bottomBtn = document.getElementById("bottomCopy");
+  if (bottomBtn) {
+    bottomBtn.addEventListener("click", function(){ doCopy(current, bottomBtn); });
+  }
+
+  function fromHash(){
+    var h = (location.hash || "").replace("#", "");
+    return ORDER.indexOf(h) === -1 ? "dino" : h;
+  }
+  window.addEventListener("hashchange", function(){ activate(fromHash(), false); });
+  activate(fromHash(), false);
+})();
+</script>
+</body>
+</html>
