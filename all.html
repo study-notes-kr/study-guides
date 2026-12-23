@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1B2A4A">
+<title>초등 무료 학습 링크 · STUDY NOTES</title>
+<meta name="description" content="지금 바로 열리는 무료 학습 링크 12곳 — EBS 초등 무료 강의, 초등 한국사·한자·과학 유튜브 채널, 무료 독서 지도안을 한 페이지에.">
+<meta property="og:title" content="초등 무료 학습 링크 · STUDY NOTES">
+<meta property="og:description" content="EBS 무료 강의, 유튜브 채널, 무료 학습 사이트 12곳을 사진 카드로 모았어요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-notes-kr.github.io/study-guides/all.html">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/all.html">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#F6F7F9;
+  --ink:#111827; --ink-2:#6B7280; --ink-3:#9CA3AF;
+  --line:#E5E7EB; --line-2:#D1D5DB;
+  --navy:#1B2A4A; --navy-2:#24365E; --gold:#B8934A; --gold-ink:#8A6A2B;
+  --maxw:960px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.6;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+button{font:inherit}
+
+/* ---------- masthead ---------- */
+.mast{max-width:var(--maxw);margin:0 auto;padding:22px 16px 18px}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:10px;font-weight:800;letter-spacing:.22em;color:var(--ink-3);white-space:nowrap}
+.mast-top b{color:var(--navy)}
+.mast h1{margin:14px 0 0;font-size:clamp(28px,8vw,40px);font-weight:800;line-height:1.18;letter-spacing:-.045em;color:var(--navy)}
+.mast h1 em{font-style:normal;color:var(--gold)}
+.mast .sub{margin:10px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-2)}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.controls-in{max-width:var(--maxw);margin:0 auto;padding:12px 16px 12px}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--ink-3);pointer-events:none}
+.search input{width:100%;height:46px;padding:0 14px 0 40px;border:1px solid var(--line-2);border-radius:12px;
+  background:#fff;color:var(--ink);font-size:15px;letter-spacing:-.01em;outline:none;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--ink-3)}
+.search input:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(27,42,74,.10)}
+.chips{display:flex;flex-wrap:wrap;gap:8px 7px;margin-top:10px;padding:1px 1px 1px}
+.chip{flex:0 0 auto;height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:#374151;font-size:12.5px;font-weight:700;letter-spacing:-.01em;cursor:pointer;white-space:nowrap;
+  transition:background .12s ease,color .12s ease,border-color .12s ease}
+.chip:hover{border-color:var(--line-2)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (min-width:600px){.chip{height:36px;padding:0 14px;font-size:13px}}
+
+/* ---------- grid ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:16px 16px 44px}
+.count{margin:0 2px 12px;font-size:12px;font-weight:600;color:var(--ink-3)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:940px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(17,24,39,.04);transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 26px -18px rgba(17,24,39,.32)}
+.card:focus-within{box-shadow:0 0 0 3px rgba(27,42,74,.12)}
+.card[hidden]{display:none}
+.thumb{margin:0;aspect-ratio:16/9;background:var(--surface);overflow:hidden}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.body{display:flex;flex-direction:column;flex:1 1 auto;padding:14px 16px 16px}
+.kicker{margin:0;font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--gold-ink);line-height:1.4}
+.card h2{margin:5px 0 0;font-size:18px;font-weight:800;line-height:1.3;letter-spacing:-.03em;color:var(--ink)}
+.desc{margin:6px 0 14px;font-size:13.5px;line-height:1.55;color:var(--ink-2)}
+.go{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;width:100%;min-height:44px;
+  padding:0 14px;border-radius:10px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;letter-spacing:-.01em;
+  transition:background .12s ease,transform .12s ease}
+.go:hover{background:var(--navy-2)}
+.go:active{transform:scale(.99)}
+.go svg{width:16px;height:16px;flex:0 0 auto}
+.empty{margin:8px 2px 0;padding:26px 16px;border:1px dashed var(--line-2);border-radius:14px;text-align:center;font-size:13.5px;color:var(--ink-2)}
+.empty[hidden]{display:none}
+
+/* ---------- footer ---------- */
+.foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:12px;line-height:1.7;color:var(--ink-3)}
+.foot b{color:var(--ink-2);font-weight:700}
+@media (prefers-reduced-motion:reduce){.card,.go,.chip{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="mast-top"><b>STUDY NOTES</b><span>무료 학습 링크</span></div>
+  <h1>초등 <em>무료 학습</em> 링크</h1>
+  <p class="sub">EBS · 유튜브 · 무료 사이트에서 지금 바로 열리는 것만 골랐어요.</p>
+</header>
+
+<section class="controls" aria-label="검색과 분류">
+  <div class="controls-in">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="채널 · 과목으로 검색" aria-label="링크 검색" autocomplete="off">
+    </div>
+    <div class="chips" role="group" aria-label="분류 선택">
+      <button class="chip" type="button" data-cat="전체" aria-pressed="true">전체</button>
+      <button class="chip" type="button" data-cat="한국사" aria-pressed="false">한국사</button>
+      <button class="chip" type="button" data-cat="국어·독서·한자" aria-pressed="false">국어·독서·한자</button>
+      <button class="chip" type="button" data-cat="과학·상식" aria-pressed="false">과학·상식</button>
+      <button class="chip" type="button" data-cat="EBS" aria-pressed="false">EBS</button>
+      <button class="chip" type="button" data-cat="유튜브" aria-pressed="false">유튜브</button>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <p class="count" id="count" aria-live="polite">12곳</p>
+
+  <div class="grid" id="grid">
+
+    <article class="card" data-cat="한국사 유튜브" data-text="공부방 찐천재 5분 역사 만화로 한국사 흐름을 잡아요. 유튜브 한국사">
+      <figure class="thumb"><img src="./assets/hub/jjincheoljae.webp" alt="공부방 찐천재 채널의 3·1 운동 역사 만화 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 한국사</p>
+        <h2>공부방 찐천재</h2>
+        <p class="desc">5분 역사 만화로 한국사 흐름을 잡아요.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCtVQ7lwb1Df2G73KPP94fjQ" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="한국사 유튜브" data-text="최태성 초등TV 어려운 한국사 흐름을 초등 눈높이로 짧게 정리해요. 유튜브 한국사">
+      <figure class="thumb"><img src="./assets/hub/choetae.webp" alt="최태성 초등TV 채널의 초등 한국사 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 한국사</p>
+        <h2>최태성 초등TV</h2>
+        <p class="desc">한국사 큰 흐름을 초등 눈높이로 짧게 정리해요.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCYSmFPHb7224KrtlqmoTs2w" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="한국사 유튜브" data-text="지니스쿨 역사 애니메이션으로 한국사 큰 줄기를 잡아요. 유튜브 한국사">
+      <figure class="thumb"><img src="./assets/hub/geni.webp" alt="지니스쿨 역사 채널의 조선 왕조 애니메이션 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 한국사</p>
+        <h2>지니스쿨 역사</h2>
+        <p class="desc">애니메이션으로 한국사 큰 줄기를 잡아요.</p>
+        <a class="go" href="https://www.youtube.com/@Geni_History" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="한국사" data-text="용선생 클래스 한국사 세계사 과학 국어 교실 무료 회원가입 음성 강의와 자료 무료 사이트 한국사">
+      <figure class="thumb"><img src="./assets/hub/yongclass.webp" alt="용선생 클래스 홈페이지의 한국사·세계사 교실 화면" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">무료 사이트 · 한국사</p>
+        <h2>용선생 클래스</h2>
+        <p class="desc">무료 가입만 하면 한국사·세계사 교실 음성 강의와 자료를 볼 수 있어요.</p>
+        <a class="go" href="https://www.yongclass.com" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="한국사 EBS" data-text="EBS 역사가 술술 초등 1~6학년 한국사 76강 무료 위인 이야기 EBS">
+      <figure class="thumb"><img src="./assets/hub/ebs-sulsul.webp" alt="EBS 역사가 술술 강좌 대표 이미지" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">EBS · 한국사</p>
+        <h2>EBS 역사가 술술</h2>
+        <p class="desc">위인 이야기로 한국사 흐름을 잡는 EBS 초등 한국사 76강.</p>
+        <a class="go" href="https://primary.ebs.co.kr/course/view?courseId=10202560" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="한국사 EBS" data-text="EBS 매일 쉬운 스토리 한국사 1 2편 하루 한 편으로 한국사 정리 30강 EBS">
+      <figure class="thumb"><img src="./assets/hub/ebs-story.webp" alt="EBS 매일 쉬운 스토리 한국사 강좌 대표 이미지" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">EBS · 한국사</p>
+        <h2>EBS 매일 쉬운 스토리 한국사</h2>
+        <p class="desc">하루 한 편씩, 1·2편 30강으로 한국사를 스토리로 정리해요.</p>
+        <a class="go" href="https://primary.ebs.co.kr/course/series/list?seriesId=S00112" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="국어·독서·한자 EBS" data-text="EBS 천하무적 한자 900 만화 노래로 익히는 기본 한자 900자 217강 EBS">
+      <figure class="thumb"><img src="./assets/hub/ebs-hanja.webp" alt="EBS 천하무적 한자 900 강좌 대표 이미지" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">EBS · 한자</p>
+        <h2>EBS 천하무적 한자 900</h2>
+        <p class="desc">만화와 노래로 익히는 기본 한자 900자, 217강 무료.</p>
+        <a class="go" href="https://primary.ebs.co.kr/pleasure/course/view?courseId=10001543" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="국어·독서·한자 EBS 유튜브" data-text="EBS 키즈 동요 동화 영어 아이 눈높이 영상 어린이 채널 유튜브 EBS">
+      <figure class="thumb"><img src="./assets/hub/ebskids.webp" alt="EBS Kids 채널의 동요 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">EBS · 유튜브</p>
+        <h2>EBS 키즈</h2>
+        <p class="desc">동요·동화·영어까지, 아이 눈높이 영상만 모았어요.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCRTa5N3Kjrhg20Xkd6v2qnQ" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="국어·독서·한자" data-text="YES24 무료 독서 지도안 학년별 독서 활동지 PDF 책마다 질문 빈칸 정리 글쓰기 로그인 없이 무료 사이트 독서">
+      <figure class="thumb"><img src="./assets/hub/yes24-reading.webp" alt="YES24 독서 지도안 페이지 화면" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">무료 사이트 · 독서</p>
+        <h2>YES24 무료 독서 지도안</h2>
+        <p class="desc">책마다 질문·빈칸 정리·글쓰기 활동지 PDF를 로그인 없이 받아요.</p>
+        <a class="go" href="https://www.yes24.com/Mall/School/ReadingGuidance" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="과학·상식 유튜브" data-text="사물궁이 잡학지식 엉뚱한 호기심을 과학으로 풀어요 유튜브 과학 상식">
+      <figure class="thumb"><img src="./assets/hub/samulgoongi.webp" alt="사물궁이 잡학지식 채널의 과학 상식 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 과학·상식</p>
+        <h2>사물궁이 잡학지식</h2>
+        <p class="desc">엉뚱한 호기심을 과학으로 풀어 주는 잡학 채널.</p>
+        <a class="go" href="https://www.youtube.com/channel/UC7F6UDq3gykPZHWRhrj_BDw" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="과학·상식 유튜브" data-text="수상한생선 생물 관찰 영상으로 생명 과학에 빠져요 유튜브 과학 상식">
+      <figure class="thumb"><img src="./assets/hub/susanghan.webp" alt="수상한생선 채널의 생물 관찰 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 과학·상식</p>
+        <h2>수상한생선</h2>
+        <p class="desc">생물 관찰 영상으로 생명 과학에 빠져요.</p>
+        <a class="go" href="https://www.youtube.com/@수상한생선" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card" data-cat="과학·상식 유튜브" data-text="코코보라 예능처럼 빨려 드는 과학 실험 신기 영상 유튜브 과학 상식">
+      <figure class="thumb"><img src="./assets/hub/kokobora.webp" alt="코코보라 채널의 실험 영상 썸네일" width="800" height="450" loading="lazy" decoding="async"></figure>
+      <div class="body">
+        <p class="kicker">유튜브 · 과학·상식</p>
+        <h2>코코보라</h2>
+        <p class="desc">예능처럼 빨려 드는 과학 실험·신기 영상.</p>
+        <a class="go" href="https://www.youtube.com/channel/UCl7MKZHz017uFK_gFrgD0sw" target="_blank" rel="noopener noreferrer">바로 가기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="empty" id="empty" hidden>찾는 링크가 없어요. 다른 낱말로 검색해 보세요.</p>
+
+  <p class="foot"><b>로그인·회원가입 없이 열리는 공개 무료 자료 모음입니다.</b><br>각 링크는 운영 기관의 공식 페이지로 연결됩니다.</p>
+</main>
+
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var q = document.getElementById('q');
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var activeCat = '전체';
+
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    var n = 0;
+    cards.forEach(function(c){
+      var cats = (c.getAttribute('data-cat') || '').split(' ');
+      var text = (c.getAttribute('data-text') || '').toLowerCase();
+      var show = (activeCat === '전체' || cats.indexOf(activeCat) !== -1) && (!term || text.indexOf(term) !== -1);
+      if (show) { c.removeAttribute('hidden'); n++; } else { c.setAttribute('hidden', ''); }
+    });
+    count.textContent = n + '곳';
+    empty.hidden = n !== 0;
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      activeCat = ch.getAttribute('data-cat');
+      chips.forEach(function(o){ o.setAttribute('aria-pressed', o === ch ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+})();
+</script>
+</body>
+</html>
