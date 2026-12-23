@@ -40,6 +40,28 @@ button{font:inherit}
 .mast h1 em{font-style:normal;color:var(--gold)}
 .mast .sub{margin:10px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-2)}
 
+/* ---------- featured ---------- */
+.feature-wrap{max-width:var(--maxw);margin:0 auto;padding:0 16px 14px}
+.feature{position:relative;display:block;overflow:hidden;border-radius:20px;padding:22px 22px 20px;
+  background:linear-gradient(145deg,#1B2A4A 0%,#24365E 58%,#1B2A4A 100%);color:#fff;
+  box-shadow:0 18px 34px -22px rgba(27,42,74,.65);transition:transform .15s ease,box-shadow .15s ease}
+.feature::before{content:"";position:absolute;inset:7px;border:1px solid rgba(184,147,74,.42);border-radius:14px;pointer-events:none}
+.feature:hover{transform:translateY(-2px);box-shadow:0 22px 38px -20px rgba(27,42,74,.7)}
+.feature:active{transform:scale(.995)}
+.feature:focus-visible{outline:3px solid rgba(184,147,74,.6);outline-offset:3px}
+.f-copy{position:relative}
+.f-kicker{margin:0;font-size:11px;font-weight:800;letter-spacing:.14em;color:#E6C98A;line-height:1.4}
+.feature h2{margin:8px 0 0;font-size:clamp(21px,6.1vw,27px);font-weight:800;line-height:1.28;letter-spacing:-.035em;color:#fff}
+.feature h2 .nb{white-space:nowrap}
+.f-sub{margin:8px 0 16px;font-size:13px;line-height:1.6;color:rgba(255,255,255,.84)}
+.f-btn{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;
+  padding:0 18px;border-radius:12px;background:#fff;color:var(--navy);font-size:15px;font-weight:800;letter-spacing:-.015em}
+@media (min-width:720px){
+  .feature{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:28px 32px}
+  .f-sub{margin-bottom:0}
+  .f-btn{flex:0 0 auto;width:auto;min-width:250px;min-height:52px;font-size:15.5px}
+}
+
 /* ---------- controls ---------- */
 .controls{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);
   -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -88,7 +110,7 @@ button{font:inherit}
 /* ---------- footer ---------- */
 .foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:12px;line-height:1.7;color:var(--ink-3)}
 .foot b{color:var(--ink-2);font-weight:700}
-@media (prefers-reduced-motion:reduce){.card,.go,.chip{transition:none}}
+@media (prefers-reduced-motion:reduce){.card,.go,.chip,.feature{transition:none}}
 </style>
 </head>
 <body>
@@ -98,6 +120,17 @@ button{font:inherit}
   <h1>초등 <em>무료 학습</em> 링크</h1>
   <p class="sub">EBS · 유튜브 · 무료 사이트에서 지금 바로 열리는 것만 골랐어요.</p>
 </header>
+
+<section class="feature-wrap" aria-label="겨울방학 추천 자료">
+  <a class="feature" href="https://study-notes-kr.github.io/study-guides/history.html">
+    <div class="f-copy">
+      <p class="f-kicker">겨울방학 추천 자료</p>
+      <h2>겨울방학 한국사 30일 완성 <span class="nb">PDF 6종</span></h2>
+      <p class="f-sub">영상 QR 포함 · QR 없는 깔끔 인쇄용 · 벽 부착용 연표/지도 · 학부모용 해설집 (로그인 없이 무료)</p>
+    </div>
+    <span class="f-btn">한국사 PDF 바로 받기 →</span>
+  </a>
+</section>
 
 <section class="controls" aria-label="검색과 분류">
   <div class="controls-in">
