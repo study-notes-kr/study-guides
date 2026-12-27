@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#9A5B22">
+<title>📚 초등 독해·어휘 무료 영상 모음 · STUDY NOTES</title>
+<meta name="description" content="한자·사자성어·교과 어휘·문해력까지, 초등 독해와 어휘를 키우는 공식 무료 영상을 상황별로 모았어요. EBS 초등·EBS Learning·국립어린이청소년도서관·국립국어원 공식 영상만.">
+<meta property="og:title" content="📚 초등 독해·어휘 무료 영상 모음 · STUDY NOTES">
+<meta property="og:description" content="한자·사자성어·교과 어휘·문해력까지, 초등 독해와 어휘를 키우는 공식 무료 영상 10곳.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-notes-kr.github.io/study-guides/reading.html">
+<meta property="og:image" content="https://study-notes-kr.github.io/study-guides/assets/hub/ebs-hanja.webp">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/reading.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B2A4A'/%3E%3Ctext x='32' y='44' font-size='32' font-family='Apple SD Gothic Neo,Pretendard,sans-serif' font-weight='800' text-anchor='middle' fill='%23E6C98A'%3E%EB%8F%85%3C/text%3E%3C/svg%3E">
+<style>
+
+:root{
+  --bg:#FAF8F3; --card:#FFFFFF;
+  --ink:#141D2E; --ink-2:#525C6E; --ink-3:#8B93A2;
+  --line:#E8E2D6; --line-2:#D4CCBC;
+  --a:#1B2A4A; --a-2:#24365E; --a-soft:#EEF1F7; --a-line:#D8DFEC;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Nanum Myeongjo","Noto Serif KR","Noto Serif CJK KR","MaruBuri",Batang,"Apple SD Gothic Neo",serif;
+  --maxw:980px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{
+  margin:0;min-height:100vh;color:var(--ink);
+  background:radial-gradient(120% 380px at 50% 0%,#FFFFFF 0%,rgba(255,255,255,0) 70%),var(--bg);
+  font-family:var(--sans);font-size:16px;line-height:1.6;letter-spacing:-.012em;
+  word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,p{margin:0}
+[hidden]{display:none!important}
+
+/* hero */
+.hero{max-width:var(--maxw);margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 20px 14px}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:10.5px;font-weight:800;letter-spacing:.2em;color:var(--ink-3);white-space:nowrap}
+.hero-top b{color:var(--a)}
+.hero h1{margin:18px 0 0;font-family:var(--serif);font-size:clamp(29px,8vw,44px);font-weight:800;
+  line-height:1.16;letter-spacing:-.045em;color:var(--a)}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero .lead{margin:14px 0 0;max-width:600px;font-size:clamp(14px,3.7vw,15.5px);line-height:1.7;color:var(--ink-2)}
+.hero .rule{display:block;width:44px;height:3px;margin-top:20px;border-radius:999px;background:var(--hl)}
+
+/* filter bar */
+.bar{position:sticky;top:0;z-index:9;background:rgba(250,248,243,.93);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:var(--maxw);margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;flex:1 1 auto;padding:2px 2px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;
+  border:1px solid var(--line-2);border-radius:999px;background:#fff;color:var(--ink-2);
+  font:inherit;font-size:13.5px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;
+  transition:background .14s ease,color .14s ease,border-color .14s ease}
+.chip small{font-size:11.5px;font-weight:800;color:var(--ink-3)}
+.chip[aria-pressed="true"]{background:var(--a);border-color:var(--a);color:#fff}
+.chip[aria-pressed="true"] small{color:rgba(255,255,255,.72)}
+.chip:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.count{flex:0 0 auto;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--ink-3);white-space:nowrap}
+
+/* list */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:18px 20px 56px}
+.list{display:grid;grid-template-columns:1fr;gap:13px}
+@media (min-width:720px){.list{grid-template-columns:repeat(2,1fr);gap:16px}}
+
+/* card */
+.vcard{display:flex;flex-direction:column;padding:16px 16px 14px;background:var(--card);
+  border:1px solid var(--line);border-radius:18px;
+  box-shadow:0 1px 2px rgba(20,29,46,.04),0 14px 26px -24px rgba(20,29,46,.35);
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.vcard:hover{transform:translateY(-3px);border-color:var(--line-2);box-shadow:0 22px 34px -24px rgba(20,29,46,.45)}
+.vcard:active{transform:scale(.993)}
+.vcard:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.vrow{display:flex;align-items:flex-start;gap:11px}
+.vbadge{flex:0 0 auto;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;
+  background:var(--a-soft);border:1px solid var(--a-line);color:var(--a)}
+.vbadge svg{width:16px;height:16px;margin-left:1px}
+.vmain{flex:1 1 auto;min-width:0}
+.vsrc{font-size:11px;font-weight:800;letter-spacing:.02em;line-height:1.5;color:var(--ink-3)}
+.vtitle{margin:2px 0 0;font-size:17px;font-weight:800;line-height:1.34;letter-spacing:-.03em;color:var(--ink)}
+.tag{flex:0 0 auto;display:inline-block;padding:4px 9px;border-radius:999px;background:var(--tb,#EEF1F7);
+  color:var(--tc,#1B2A4A);font-size:11px;font-weight:800;letter-spacing:-.01em;line-height:1.55;white-space:nowrap}
+.vdesc{margin:9px 0 13px;font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.vfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.vmeta{font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:-.01em}
+.vgo{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px 0 11px;border-radius:11px;
+  background:var(--a-soft);border:1px solid var(--a-line);color:var(--a);font-size:13px;font-weight:800;
+  letter-spacing:-.01em;transition:background .14s ease,color .14s ease,border-color .14s ease}
+.vgo svg{width:13px;height:13px}
+.vcard:hover .vgo{background:var(--a);border-color:var(--a);color:#fff}
+
+/* note + footer */
+.note{margin:0 0 16px;padding:11px 14px;border:1px dashed var(--line-2);border-radius:12px;
+  font-size:12.5px;line-height:1.65;color:var(--ink-2);background:rgba(255,255,255,.6)}
+.foot{margin-top:42px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+.foot-brand{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--a)}
+.foot p{margin-top:6px;font-size:12px;line-height:1.8;color:var(--ink-3)}
+.foot p:first-child{margin-top:0}
+
+@media (prefers-reduced-motion:reduce){
+  .vcard,.vgo,.chip{transition:none}
+  .vcard:hover{transform:none}
+}
+
+:root{--a:#9A5B22;--a-soft:#F7EEE2;--a-line:#EADBC6;--hl:#C0823B;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top"><b>STUDY NOTES</b><span>무료 영상 정주행 · 독해·어휘</span></div>
+  <h1>초등 독해·어휘<br><em>무료 영상 모음</em></h1>
+  <p class="lead">그냥 틀어 주기만 하면 되는 공식 무료 영상만 모았어요. 밥 먹을 때 5분 컷부터 주말 정주행까지, 상황에 맞게 골라 보세요.</p>
+  <span class="rule" aria-hidden="true"></span>
+</header>
+
+<nav class="bar" aria-label="상황별 필터">
+  <div class="bar-in">
+    <div class="chips" role="group" aria-label="상황 태그">
+      
+<button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <small>10</small></button>      <button class="chip" type="button" data-filter="5분 컷" aria-pressed="false">5분 컷 <small>3</small></button>      <button class="chip" type="button" data-filter="한자 입문" aria-pressed="false">한자 입문 <small>2</small></button>      <button class="chip" type="button" data-filter="독해 배경지식" aria-pressed="false">독해 배경지식 <small>3</small></button>      <button class="chip" type="button" data-filter="생활 어휘" aria-pressed="false">생활 어휘 <small>2</small></button>
+    </div>
+    <span class="count" id="count" aria-live="polite">10개 보기</span>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="note">유튜브 재생목록은 로그인 없이 바로 재생돼요. EBS 초등 강좌는 무료 회원가입 후 ‘학습신청’을 누르면 전체 강을 볼 수 있어요.</p>
+
+  <section class="list" aria-label="무료 영상 목록">
+      <a class="vcard" data-tag="5분 컷" href="https://primary.ebs.co.kr/educerti/learning/courseView?courseId=10018974" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS 초등 · 무료 강좌</p>
+            <h2 class="vtitle">스쿨랜드 사자성어</h2>
+          </div>
+          <span class="tag" style="--tc:#A8641F;--tb:#FBF1DD">5분 컷</span>
+        </div>
+        <p class="vdesc">한 편에 사자성어 하나. 3~5분 이야기로 뜻과 유래를 귀에 붙여요.</p>
+        <div class="vfoot">
+          <span class="vmeta">49강 · 한 편 3~5분</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="5분 컷" href="https://www.youtube.com/playlist?list=PLcNnMnG-Hsia5Ip-dwcyefXZCYErjD97p" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">헉깨비 · 유튜브 재생목록</p>
+            <h2 class="vtitle">고사성어(사자성어) 만화</h2>
+          </div>
+          <span class="tag" style="--tc:#A8641F;--tb:#FBF1DD">5분 컷</span>
+        </div>
+        <p class="vdesc">만화 한 편으로 사자성어의 유래와 쓰임을 2~4분에 봐요. 다음 편이 자동으로 이어져요.</p>
+        <div class="vfoot">
+          <span class="vmeta">63개 · 한 편 2~4분</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="5분 컷" href="https://www.youtube.com/channel/UCYDVdOVPcvPDPAe9MIyBvtw" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">국립도서관 · 유튜브 채널</p>
+            <h2 class="vtitle">국립어린이청소년도서관</h2>
+          </div>
+          <span class="tag" style="--tc:#A8641F;--tb:#FBF1DD">5분 컷</span>
+        </div>
+        <p class="vdesc">그림책과 동화를 읽어 주는 3~8분 영상이 올라와요. 잠자리 전 한 편 딱 좋아요.</p>
+        <div class="vfoot">
+          <span class="vmeta">채널 · 동화 영상 3~8분</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="한자 입문" href="https://www.youtube.com/playlist?list=PLQvhoNAcU3iFwkmjJ1qKfU0heiMg3i88W" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS Learning · 유튜브 재생목록</p>
+            <h2 class="vtitle">천하무적 한자 900</h2>
+          </div>
+          <span class="tag" style="--tc:#2E6B4F;--tb:#E6F2EA">한자 입문</span>
+        </div>
+        <p class="vdesc">만화와 노래로 기본 한자 900자를 차근차근. 유튜브 재생목록에 60개, EBS 초등에는 217강이 있어요.</p>
+        <div class="vfoot">
+          <span class="vmeta">60개 · EBS 초등 217강</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="한자 입문" href="https://primary.ebs.co.kr/educerti/learning/courseView?courseId=10017766" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS 초등 · 무료 강좌</p>
+            <h2 class="vtitle">스쿨랜드 한자왕국</h2>
+          </div>
+          <span class="tag" style="--tc:#2E6B4F;--tb:#E6F2EA">한자 입문</span>
+        </div>
+        <p class="vdesc">애니메이션 속 사건으로 한자어를 하나씩 익혀요. 이야기처럼 흘려 들어도 남아요.</p>
+        <div class="vfoot">
+          <span class="vmeta">26강 · 한 편 9~12분</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="독해 배경지식" href="https://www.youtube.com/playlist?list=PLQvhoNAcU3iGfLmKSNBI9QM7lJr74gPUE" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS Learning · 유튜브 재생목록</p>
+            <h2 class="vtitle">어휘랑! 교과서 한자어를 찾아라!</h2>
+          </div>
+          <span class="tag" style="--tc:#1B4F72;--tb:#E5EEF6">독해 배경지식</span>
+        </div>
+        <p class="vdesc">교과서에 나오는 한자어를 이야기로 풀어 주는 EBS 어휘 강좌. 과학·수학 용어까지 다뤄요.</p>
+        <div class="vfoot">
+          <span class="vmeta">34개 · 한 편 10분 안팎</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="독해 배경지식" href="https://www.youtube.com/playlist?list=PLKDPDirFfxZSGepuoPl3V9zJUIUcQn5Qt" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS 키즈 · 유튜브 재생목록</p>
+            <h2 class="vtitle">한자로 통하는 삼국지 모아보기</h2>
+          </div>
+          <span class="tag" style="--tc:#1B4F72;--tb:#E5EEF6">독해 배경지식</span>
+        </div>
+        <p class="vdesc">삼국지 영웅 이야기로 한자와 고사성어, 역사 배경지식을 한 번에. 2편씩 묶어 이어 봐요.</p>
+        <div class="vfoot">
+          <span class="vmeta">17개 · 2편 묶음</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="독해 배경지식" href="https://www.youtube.com/channel/UCfAvLNvgLhern55h_cXUntQ" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">전직 초등 교사 · 유튜브 채널</p>
+            <h2 class="vtitle">콩나물쌤CongSSem</h2>
+          </div>
+          <span class="tag" style="--tc:#1B4F72;--tb:#E5EEF6">독해 배경지식</span>
+        </div>
+        <p class="vdesc">20년 경력 전직 초등 교사 전병규(콩나물쌤)가 알려 주는 문해력·독해 지도법. 아이 영상 틀기 전에 부모가 먼저 보면 좋아요.</p>
+        <div class="vfoot">
+          <span class="vmeta">채널 · 문해력 이야기</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="생활 어휘" href="https://primary.ebs.co.kr/educerti/learning/courseView?courseId=10023753" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">EBS 초등 · 무료 강좌</p>
+            <h2 class="vtitle">스쿨랜드 초등생활 매너백서</h2>
+          </div>
+          <span class="tag" style="--tc:#7F4A86;--tb:#F3E8F5">생활 어휘</span>
+        </div>
+        <p class="vdesc">친구·어른과 말할 때 쓰는 생활 표현을 드라마로 배워요. 어휘가 대화로 살아나요.</p>
+        <div class="vfoot">
+          <span class="vmeta">26강 · 한 편 10~12분</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+      <a class="vcard" data-tag="생활 어휘" href="https://www.youtube.com/channel/UCQEUCVtOyPAozp76V1_Aw0A" target="_blank" rel="noopener noreferrer">
+        <div class="vrow">
+          <span class="vbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <div class="vmain">
+            <p class="vsrc">공식 · 유튜브 채널</p>
+            <h2 class="vtitle">국립국어원</h2>
+          </div>
+          <span class="tag" style="--tc:#7F4A86;--tb:#F3E8F5">생활 어휘</span>
+        </div>
+        <p class="vdesc">우리말과 한글에 관한 공식 영상. 평소 헷갈렸던 낱말을 정확히 알려 줘요.</p>
+        <div class="vfoot">
+          <span class="vmeta">채널 · 우리말 영상</span>
+          <span class="vgo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.3 0-1.7L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg> 바로 보기</span>
+        </div>
+      </a>
+  </section>
+
+  <footer class="foot">
+    <p class="foot-brand">STUDY NOTES · 무료 공개 링크 모음</p>
+    <p>개인정보 수집 · 광고 · 쿠키 추적 0건</p>
+    <p>각 링크는 운영 기관의 공식 페이지로 연결됩니다.</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.vcard');
+  var count=document.getElementById('count');
+  function apply(tag){
+    var n=0;
+    for(var i=0;i<cards.length;i++){
+      var show=(tag==='all')||(cards[i].getAttribute('data-tag')===tag);
+      if(show){cards[i].removeAttribute('hidden');n++;}else{cards[i].setAttribute('hidden','');}
+    }
+    if(count){count.textContent=n+'개 보기';}
+  }
+  for(var i=0;i<chips.length;i++){
+    chips[i].addEventListener('click',(function(ch){
+      return function(){
+        for(var j=0;j<chips.length;j++){chips[j].setAttribute('aria-pressed',chips[j]===ch?'true':'false');}
+        apply(ch.getAttribute('data-filter'));
+      };
+    })(chips[i]));
+  }
+})();
+</script>
+
+</body>
+</html>
