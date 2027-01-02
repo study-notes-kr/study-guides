@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1B2A4A">
+<title>초1~6 교육청 무료 자료 한곳에 · STUDY NOTES</title>
+<meta name="description" content="초1~6 겨울방학·새학기, 문제집 사기 전에 볼 교육청·공공기관 무료 자료 12종 — 경북·인천·서울 교육청과 한국교육학술정보원(KERIS), EBS가 무료로 공개한 수학·국어·독서·공부 습관 자료를 학년별로 골라 한 페이지에.">
+<meta property="og:title" content="초1~6 교육청 무료 자료 한곳에 · STUDY NOTES">
+<meta property="og:description" content="경북·인천·서울 교육청, 한국교육학술정보원(KERIS), EBS 무료 자료 12종을 초1~초6 학년별로 골랐어요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://study-notes-kr.github.io/study-guides/edu-all.html">
+<link rel="canonical" href="https://study-notes-kr.github.io/study-guides/edu-all.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B2A4A'/%3E%3Ctext x='32' y='42' font-size='24' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23E6C98A'%3E1~6%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#F6F7F9;
+  --ink:#111827; --ink-2:#6B7280; --ink-3:#9CA3AF;
+  --line:#E5E7EB; --line-2:#D1D5DB;
+  --navy:#1B2A4A; --navy-2:#24365E; --gold:#B8934A; --gold-ink:#8A6A2B;
+  --gold-soft:#F6ECD8; --gold-line:#EADFC8; --navy-soft:#E8EDF7; --navy-line:#D5DEED;
+  --maxw:960px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;line-height:1.6;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,p{margin:0}
+button{font-family:inherit}
+
+/* ---------- masthead ---------- */
+.mast{max-width:var(--maxw);margin:0 auto;padding:22px 16px 6px}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:10px;font-weight:800;letter-spacing:.22em;color:var(--ink-3);white-space:nowrap}
+.mast-top b{color:var(--navy)}
+.mast h1{margin:14px 0 0;font-size:clamp(26px,7.4vw,40px);font-weight:800;line-height:1.2;letter-spacing:-.045em;color:var(--navy)}
+.mast h1 em{font-style:normal;color:var(--gold)}
+.mast h1 small{display:inline-block;font-size:.52em;font-weight:800;letter-spacing:-.02em;color:var(--navy);vertical-align:middle;transform:translateY(-.08em)}
+.mast .sub{margin:10px 0 0;font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+
+/* ---------- grade tabs (sticky) ---------- */
+.tabs{position:sticky;top:0;z-index:20;margin-top:14px;background:rgba(255,255,255,.94);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  -webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px)}
+.tabs-in{max-width:var(--maxw);margin:0 auto;display:flex;gap:7px;padding:10px 16px;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs-in::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;
+  border:1px solid var(--line-2);border-radius:999px;background:#fff;color:#374151;
+  font-size:13px;font-weight:800;letter-spacing:-.015em;white-space:nowrap;cursor:pointer;
+  transition:border-color .12s ease,background .12s ease,color .12s ease}
+.tab:hover{border-color:var(--navy)}
+.tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab[aria-pressed="true"] .dot{background:var(--gold)}
+.tab .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line-2);margin-right:6px}
+@media (max-width:420px){.tab{padding:0 12px;font-size:12.5px;min-height:36px}}
+
+/* ---------- filter bar ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:12px 16px 44px}
+.fbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 2px 12px}
+.fbar .now{font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.fbar .now b{color:var(--gold)}
+.fbar .hint{font-size:11.5px;color:var(--ink-3);font-weight:600}
+
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+
+.card{display:flex;flex-direction:column;scroll-margin-top:66px;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px;
+  box-shadow:0 1px 2px rgba(17,24,39,.04);transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 26px -18px rgba(17,24,39,.32)}
+.card[hidden]{display:none}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.num{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--gold);margin-right:2px}
+.badge{display:inline-flex;align-items:center;height:25px;padding:0 10px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+.badge-gb{background:var(--navy);color:#fff}
+.badge-ic{background:var(--gold-soft);color:var(--gold-ink);border:1px solid var(--gold-line)}
+.badge-se{background:var(--navy-soft);color:var(--navy);border:1px solid var(--navy-line)}
+.badge-kr{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.badge-ebs{background:#fff;color:var(--gold-ink);border:1px solid var(--gold)}
+.badge-gr{background:#F3F4F6;color:#1F2937;border:1px solid var(--line-2);font-weight:800}
+.tag{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--ink-3);white-space:nowrap}
+.card h2{margin:10px 0 0;font-size:18.5px;font-weight:800;line-height:1.32;letter-spacing:-.035em;color:var(--ink)}
+.why{margin:8px 0 0;font-size:14px;line-height:1.62;color:#374151}
+.note{margin:7px 0 0;font-size:12.5px;line-height:1.58;color:var(--ink-2)}
+.tip{margin:12px 0 0;padding:9px 12px 10px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.tip b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--gold-ink);margin-bottom:2px}
+.tip p{font-size:13px;line-height:1.55;color:#374151}
+.go{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;width:100%;min-height:46px;
+  padding:0 15px;border-radius:10px;background:var(--navy);color:#fff;font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+  transition:background .12s ease,transform .12s ease}
+.go:hover{background:var(--navy-2)}
+.go:active{transform:scale(.99)}
+.go svg{width:16px;height:16px;flex:0 0 auto}
+.go .host{font-size:11.5px;font-weight:600;opacity:.72;letter-spacing:0}
+.go-row{display:flex;gap:8px;margin-top:14px}
+.go-row .go{margin-top:0;flex:1;min-height:46px;padding:0 12px;justify-content:center;gap:8px}
+.go-row .go span{font-size:14px}
+.sub-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.sub-links .sl{font-size:11px;font-weight:800;color:var(--ink-3);letter-spacing:.02em;margin-right:2px}
+.sub-links a{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border:1px solid var(--line-2);border-radius:999px;
+  background:#fff;color:#374151;font-size:12px;font-weight:700;letter-spacing:-.01em}
+.sub-links a:hover{border-color:var(--navy);color:var(--navy)}
+.sub-links a.on{border-color:var(--navy);background:var(--navy-soft);color:var(--navy)}
+
+/* ---------- footer ---------- */
+.foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:12px;line-height:1.75;color:var(--ink-3)}
+.foot b{color:var(--ink-2);font-weight:700}
+@media (prefers-reduced-motion:reduce){.card,.go{transition:none}.card:hover{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="mast-top"><b>STUDY NOTES</b><span>초등 전 학년 · 무료 자료</span></div>
+  <h1>문제집 사기 전에,<br><em>교육청 무료 자료</em> <small>(초1~초6)</small></h1>
+  <p class="sub">경북·인천·서울 교육청과 한국교육학술정보원(KERIS), EBS가 무료로 공개한 자료 12종을 학년별로 골랐어요. 위에서 학년을 누르면 그 학년에 맞는 자료만 보여요.</p>
+</header>
+
+<nav class="tabs" aria-label="학년 선택">
+  <div class="tabs-in" id="tabs" role="group" aria-label="학년별 자료 보기">
+    <button class="tab" type="button" data-g="all" aria-pressed="true"><span class="dot"></span>전체 보기</button>
+    <button class="tab" type="button" data-g="1" aria-pressed="false"><span class="dot"></span>예비 초1</button>
+    <button class="tab" type="button" data-g="2" aria-pressed="false"><span class="dot"></span>예비 초2</button>
+    <button class="tab" type="button" data-g="3" aria-pressed="false"><span class="dot"></span>예비 초3</button>
+    <button class="tab" type="button" data-g="4" aria-pressed="false"><span class="dot"></span>예비 초4</button>
+    <button class="tab" type="button" data-g="5" aria-pressed="false"><span class="dot"></span>예비 초5</button>
+    <button class="tab" type="button" data-g="6" aria-pressed="false"><span class="dot"></span>예비 초6</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="fbar">
+    <p class="now" id="now">전체 보기 · <b>12개 자료</b></p>
+    <p class="hint">학년을 누르면 골라 보여요</p>
+  </div>
+
+  <div class="grid" id="grid">
+
+    <article class="card" id="c01" data-grades="1,2,3,4">
+      <div class="meta">
+        <span class="num">01</span>
+        <span class="badge badge-gb">경북교육청</span>
+        <span class="badge badge-gr">초1~4</span>
+        <span class="tag">수학</span>
+      </div>
+      <h2>「수리력+」 초등 1~4학년 — 학년마다 10차시</h2>
+      <p class="why">1~4학년 수학 40차시. 1~2학년은 「생활 속 수리력+」로 교실·강당·급식실 같은 학교 공간을, 3~4학년은 「지역 속 수리력+」로 안동국제탈춤페스티벌·신라금관 같은 경북의 문화유산을 따라가며 수학을 풀어요.</p>
+      <p class="note">들어가서 맨 위 학년 칸(<b>1~4학년</b>)을 누르면 그 학년 차시 10개(1학기 5·2학기 5)가 열려요. 회원가입·로그인 없이 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>1차시씩만 풀기. 1학기 5차시를 먼저 끝내면 열흘이면 학년 수학 한 바퀴를 미리 해 둬요.</p></div>
+      <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/math/1-4/index.html" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">school.gyo6.net</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c02" data-grades="5,6">
+      <div class="meta">
+        <span class="num">02</span>
+        <span class="badge badge-gb">경북교육청</span>
+        <span class="badge badge-gr">초5~6</span>
+        <span class="tag">수학</span>
+      </div>
+      <h2>「수리력+」 초등 5~6학년 — 학년마다 10차시</h2>
+      <p class="why">5~6학년 수학 20차시. 약수와 배수, 분수의 곱셈, 합동과 대칭, 비와 비율, 원의 넓이 같은 단원을 전통 음식 축제·K-POP 콘서트·세계 일주 이야기로 풀어요.</p>
+      <p class="note">들어가서 맨 위 <b>5·6학년</b> 칸을 누르면 그 학년 차시 10개(1학기 5·2학기 5)가 열려요. 회원가입·로그인 없이 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>이번 주 학교에서 배우는 단원과 이름이 같은 차시 하나만 골라 풀기.</p></div>
+      <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/math/5-6/index.html" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">school.gyo6.net</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c03" data-grades="1,2">
+      <div class="meta">
+        <span class="num">03</span>
+        <span class="badge badge-gb">경북교육청</span>
+        <span class="badge badge-gr">초1~2</span>
+        <span class="tag">국어·독서</span>
+      </div>
+      <h2>이솝우화와 함께하는 문해력+ (초1~2)</h2>
+      <p class="why">이솝우화 20편(1학년 10편·2학년 10편). 이야기 듣기 → 스스로 읽기 → 읽기 퀴즈 → 어휘 학습 순서로 이어져요. 1학년은 《곰과 두 여행자》부터, 2학년은 《사자와 은혜 갚은 생쥐》부터 시작해요.</p>
+      <p class="note">학년 버튼으로 첫 편을 열고, 다음 편은 아래 <b>20편 목록</b>에서 골라요. 로그인 없이 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>한 편 듣고 따라 읽은 뒤 퀴즈만 풀기. 하루 한 편이면 열흘이면 열 편이에요.</p></div>
+      <div class="go-row">
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/literacy/1-01/index.html" target="_blank" rel="noopener noreferrer"><span>1학년 첫 편</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/literacy/2-01/index.html" target="_blank" rel="noopener noreferrer"><span>2학년 첫 편</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="sub-links"><span class="sl">school.gyo6.net</span><a href="https://school.gyo6.net/ask/na/ntt/selectNttList.do?mi=10216789&amp;bbsId=20005513" target="_blank" rel="noopener noreferrer">문해력+ 1~2학년 20편 목록 →</a></div>
+    </article>
+
+    <article class="card" id="c04" data-grades="3,4">
+      <div class="meta">
+        <span class="num">04</span>
+        <span class="badge badge-gb">경북교육청</span>
+        <span class="badge badge-gr">초3~4</span>
+        <span class="tag">국어·독서</span>
+      </div>
+      <h2>동화와 함께하는 문해력+ (초3~4)</h2>
+      <p class="why">동화 20편(3학년 10편·4학년 10편)을 읽고 들어가기 → 스스로 읽기 → 읽기 퀴즈 → 어휘 학습 → 똑똑해져요 순서로 이어지는 웹 e-book. 3학년은 《아낌없이 주는 나무》, 4학년은 《장난꾸러기 봉이 김선달》이 들어 있어요.</p>
+      <p class="note">학년 버튼으로 열면 목차보기에서 그 학년 10편을 골라 볼 수 있어요. 로그인 없이 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>한 편 읽고 퀴즈까지 풀면 그날 몫 끝. 열흘이면 열 편을 다 읽어요.</p></div>
+      <div class="go-row">
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/3-21/index.html" target="_blank" rel="noopener noreferrer"><span>3학년</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/4-22/index.html" target="_blank" rel="noopener noreferrer"><span>4학년</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="sub-links"><span class="sl">school.gyo6.net · 로그인 없이 무료</span></div>
+    </article>
+
+    <article class="card" id="c05" data-grades="5,6">
+      <div class="meta">
+        <span class="num">05</span>
+        <span class="badge badge-gb">경북교육청</span>
+        <span class="badge badge-gr">초5~6</span>
+        <span class="tag">국어·독서</span>
+      </div>
+      <h2>고전과 함께하는 문해력+ (초5~6)</h2>
+      <p class="why">고전 20편(5학년 10편·6학년 10편). 《토끼전》(5학년), 《허생전》(6학년)처럼 이름은 알지만 읽어 보기 어려웠던 고전을 스스로 읽고, 읽기 퀴즈 → 어휘 학습 → 똑똑해져요까지 이어서 풀어요.</p>
+      <p class="note">학년 버튼으로 열면 목차보기에서 그 학년 10편을 골라 볼 수 있어요. 로그인 없이 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>하루 한 편. 읽기 전에 제목을 보고 ‘무슨 이야기일까’ 한 줄 예상해 보기.</p></div>
+      <div class="go-row">
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/6-24/index.html" target="_blank" rel="noopener noreferrer"><span>5학년</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="go" href="https://school.gyo6.net/upload/ask/aesopsFables/6-25/index.html" target="_blank" rel="noopener noreferrer"><span>6학년</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="sub-links"><span class="sl">school.gyo6.net · 로그인 없이 무료</span></div>
+    </article>
+
+    <article class="card" id="c06" data-grades="1,2,3">
+      <div class="meta">
+        <span class="num">06</span>
+        <span class="badge badge-ic">인천광역시교육청</span>
+        <span class="badge badge-gr">초1~3</span>
+        <span class="tag">공부 습관</span>
+      </div>
+      <h2>《스스로 공부하는 비법》 초등 1~3학년 (100쪽)</h2>
+      <p class="why">인천광역시교육청이 초등 1~3학년용으로 만든 100쪽 e-book. 나의 학습 상태 체크 → 학습 유형 찾기 → 동기와 목표 세우기·독서·기록·집중·시간 관리·취약 부분·습관 만들기까지 7가지 전략으로 이어져요.</p>
+      <p class="note">3학년 기준으로 만든 책이라 1~2학년은 부모님이 함께 봐 주세요. 인천교육 e-book에서 무료 열람, 로그인 없음.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>처음부터 다 읽지 말고 18~22쪽 ‘나의 학습 상태’와 ‘학습 유형’부터. 중간중간 활동지를 인쇄해 써요.</p></div>
+      <a class="go" href="https://aicei.ice.go.kr/ebook/book/20220718_102121/" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">aicei.ice.go.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c07" data-grades="4,5,6">
+      <div class="meta">
+        <span class="num">07</span>
+        <span class="badge badge-ic">인천광역시교육청</span>
+        <span class="badge badge-gr">초4~6</span>
+        <span class="tag">공부 습관</span>
+      </div>
+      <h2>《스스로 공부하는 비법》 초등 4~6학년 (104쪽)</h2>
+      <p class="why">인천광역시교육청이 초등 4~6학년용으로 만든 104쪽 e-book. 내 학습 상태를 체크하고 학습 유형을 찾은 뒤, 목표 세우기·독서·기록·집중·취약 부분·66일 습관 달력까지 7가지 전략으로 이어져요.</p>
+      <p class="note">뒤쪽 주간 공부 계획표·학습 다짐표 활동지는 그대로 인쇄해서 쓸 수 있어요. 인천교육 e-book에서 무료 열람, 로그인 없음.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>방학 첫날 18~22쪽 체크리스트만 보고, 32~37쪽 계획표를 인쇄해 벽에 붙이기.</p></div>
+      <a class="go" href="https://aicei.ice.go.kr/ebook/book/20230307_091115/" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">aicei.ice.go.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c08" data-grades="1,2,3,4,5,6">
+      <div class="meta">
+        <span class="num">08</span>
+        <span class="badge badge-se">서울특별시교육청</span>
+        <span class="badge badge-gr">초1~6</span>
+        <span class="tag">독서</span>
+      </div>
+      <h2>2026년 겨울방학 권장도서 40권 (어린이도서관)</h2>
+      <p class="why">서울특별시교육청 어린이도서관이 이번 겨울에 내놓은 권장도서 목록. 유아·초1~2·초3~4·초5~6로 나눠 연령별 10권씩, 모두 40권이에요. 내 학년 칸의 10권만 보면 돼요.</p>
+      <p class="note">게시글 아래 PDF·엑셀 파일로 내려받아요. 무료, 로그인 없음.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>잠자기 전 1권. 10권 중 동네 도서관에서 빌릴 수 있는 3권을 먼저 골라 읽어요.</p></div>
+      <a class="go" href="https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761717&amp;manage_idx=2521&amp;menu_idx=306" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">childlib.sen.go.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c09" data-grades="1,2,3,4,5,6">
+      <div class="meta">
+        <span class="num">09</span>
+        <span class="badge badge-se">서울특별시교육청</span>
+        <span class="badge badge-gr">초1~6</span>
+        <span class="tag">교과 독서</span>
+      </div>
+      <h2>교과연계 독서정보 — 초1~6학년 1,898권</h2>
+      <p class="why">2022 개정 교육과정에 맞춰 서울시교육청 도서관·평생학습관 어린이실 협의회가 고른 교과 연계 도서. 초1~2 958권, 초3~4 532권, 초5~6 408권, 모두 1,898권이에요. 초1~2는 국어·수학·바슬즐, 초3~6은 국어·도덕·수학·사회·과학 단원과 이어져 있어요.</p>
+      <p class="note">게시글에 붙은 엑셀 목록을 받아 학년·과목·단원으로 걸러 보세요. 무료, 로그인 없음.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>다음에 배울 단원 하나를 정하고, 거기 붙은 책 1권만 골라 읽기. 그게 교과서 예습이 돼요.</p></div>
+      <a class="go" href="https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1708838&amp;manage_idx=1123&amp;menu_idx=117" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">childlib.sen.go.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c10" data-grades="1,2,3,4,5,6">
+      <div class="meta">
+        <span class="num">10</span>
+        <span class="badge badge-kr">한국교육학술정보원</span>
+        <span class="badge badge-gr">초1~6</span>
+        <span class="tag">수학</span>
+      </div>
+      <h2>똑똑! 수학탐험대</h2>
+      <p class="why">교육부·한국교육학술정보원(KERIS)과 시도교육청이 함께 만든 초등 1~6학년 무료 수학. 교과활동으로 개념을 잡고, 섬을 여행하며 미션을 깨는 탐험활동과 디지털 교구까지 있어요. 푼 결과를 보고 약한 개념을 다시 골라 줘요.</p>
+      <p class="note">웹(toctocmath.kr)과 앱 모두 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>교과활동에서 지난 학기 단원 하나씩, 주말엔 탐험활동으로 게임처럼 복습해요.</p></div>
+      <a class="go" href="https://www.toctocmath.kr/" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">toctocmath.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c11" data-grades="1,2,3,4,5,6">
+      <div class="meta">
+        <span class="num">11</span>
+        <span class="badge badge-kr">한국교육학술정보원</span>
+        <span class="badge badge-gr">초1~6</span>
+        <span class="tag">독서 기록</span>
+      </div>
+      <h2>독서로</h2>
+      <p class="why">교육부·한국교육학술정보원(KERIS)이 운영하는 독서교육 통합 플랫폼. 학교도서관 이용 현황과 독서 활동을 관리하고, 읽은 책을 기록하면 맞춤형 독서 정보를 받아볼 수 있어요.</p>
+      <p class="note">겨울방학 권장도서 10권을 읽고 여기에 한 줄씩 남겨 보세요. 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>읽은 쪽수와 한 줄 느낌만 적어도 한 달이면 독서 이력이 한 권 분량으로 쌓여요.</p></div>
+      <a class="go" href="https://read365.edunet.net/" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">read365.edunet.net</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </article>
+
+    <article class="card" id="c12" data-grades="1,2,3,4,5,6">
+      <div class="meta">
+        <span class="num">12</span>
+        <span class="badge badge-ebs">EBS</span>
+        <span class="badge badge-gr">초1~6</span>
+        <span class="tag">수학</span>
+      </div>
+      <h2>EBSMath — 초등 1~6학년 수학</h2>
+      <p class="why">EBS가 만든 무료 수학 학습 사이트. 초등 1~6학년을 학년·학기·단원별로 나눠 영상·게임·웹툰으로 개념을 익혀요. 학년마다 ‘매일 10분 수학’도 있어요.</p>
+      <p class="note">아래 학년을 누르면 그 학년 단원 목록으로 바로 열려요. 무료.</p>
+      <div class="tip"><b>하루 10~15분 활용 팁</b><p>오늘 배운 단원 영상 하나만 보고, 같은 단원 게임으로 마무리하기.</p></div>
+      <a class="go" href="https://www.ebsmath.co.kr/" target="_blank" rel="noopener noreferrer"><span>바로 가기 <span class="host">ebsmath.co.kr</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      <div class="sub-links"><span class="sl">학년별 단원</span><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD01" target="_blank" rel="noopener noreferrer" data-g="1">1학년</a><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD02" target="_blank" rel="noopener noreferrer" data-g="2">2학년</a><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD03" target="_blank" rel="noopener noreferrer" data-g="3">3학년</a><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD04" target="_blank" rel="noopener noreferrer" data-g="4">4학년</a><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD05" target="_blank" rel="noopener noreferrer" data-g="5">5학년</a><a href="https://www.ebsmath.co.kr/resource/rscList?grdCd=EGRD06" target="_blank" rel="noopener noreferrer" data-g="6">6학년</a></div>
+    </article>
+
+  </div>
+
+  <p class="foot"><b>모두 경북교육청 · 인천광역시교육청 · 서울특별시교육청 · 한국교육학술정보원(KERIS) · EBS가 무료로 공개한 공식 페이지로 연결됩니다.</b><br>광고·제휴·추천인 링크 없음 · 2027년 1월 2일 기준 모든 링크 직접 접속 확인</p>
+</main>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('#tabs .tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var nowEl = document.getElementById('now');
+  var NAMES = {all:'전체 보기', '1':'예비 초1', '2':'예비 초2', '3':'예비 초3', '4':'예비 초4', '5':'예비 초5', '6':'예비 초6'};
+  var current = 'all';
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+
+  function apply(g, doHash){
+    if (!NAMES[g]) g = 'all';
+    current = g;
+    var shown = 0;
+    cards.forEach(function(c){
+      var gs = (c.getAttribute('data-grades') || '').split(',');
+      var on = (g === 'all') || gs.indexOf(g) !== -1;
+      c.hidden = !on;
+      if (on) {
+        shown += 1;
+        var num = c.querySelector('.num');
+        if (num) num.textContent = pad(shown);
+      }
+      // EBSMath 학년 칩 강조
+      var chips = c.querySelectorAll('.sub-links a[data-g]');
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].classList.toggle('on', g !== 'all' && chips[i].getAttribute('data-g') === g);
+      }
+    });
+    tabs.forEach(function(t){
+      t.setAttribute('aria-pressed', t.getAttribute('data-g') === g ? 'true' : 'false');
+    });
+    nowEl.innerHTML = NAMES[g] + ' · <b>' + shown + '개 자료</b>';
+    if (doHash !== false) {
+      var h = (g === 'all') ? '#all' : ('#g' + g);
+      if (location.hash !== h && history.replaceState) history.replaceState(null, '', h);
+    }
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){ apply(t.getAttribute('data-g')); });
+  });
+
+  function fromHash(){
+    var h = location.hash || '';
+    var m = h.match(/^#g([1-6])$/);
+    if (m) return m[1];
+    if (h === '#all') return 'all';
+    return 'all';
+  }
+
+  window.addEventListener('hashchange', function(){ apply(fromHash(), false); });
+
+  // 첫 로드: 해시가 있으면 그 학년으로
+  if (location.hash) apply(fromHash(), false);
+  else apply('all', false);
+})();
+</script>
+
+</body>
+</html>
